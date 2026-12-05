@@ -30,7 +30,7 @@ final class StoreManager {
         updatesTask = Task {
             for await result in Transaction.updates {
                 guard case .verified(let transaction) = result else { continue }
-                handler(transaction.jwsRepresentation)
+                handler(result.jwsRepresentation)
                 await transaction.finish()
             }
         }
@@ -64,7 +64,7 @@ final class StoreManager {
             // ever fails, Restore Purchases re-derives the same JWS
             // from currentEntitlements and re-verifies. Finishing here
             // stops StoreKit redelivering this transaction every launch.
-            let jws = transaction.jwsRepresentation
+            let jws = verification.jwsRepresentation
             await transaction.finish()
             return .success(jws: jws, transaction: transaction)
         case .userCancelled:
@@ -83,7 +83,7 @@ final class StoreManager {
             guard NativeConfig.productIDs.contains(transaction.productID) else { continue }
             if let revocation = transaction.revocationDate, revocation <= Date() { continue }
             if let expiry = transaction.expirationDate, expiry <= Date() { continue }
-            return transaction.jwsRepresentation
+            return result.jwsRepresentation
         }
         return nil
     }
