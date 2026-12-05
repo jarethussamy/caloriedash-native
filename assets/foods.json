@@ -1,9 +1,9 @@
 {
  "source": "CalorieDash web app deploy/index.html (RAW + REST_RAW)",
- "generatedAt": "2026-12-04T08:36:35.685878+00:00",
+ "generatedAt": "2026-12-05T19:25:54.504647+00:00",
  "counts": {
   "foods": 188,
-  "restaurants": 523
+  "restaurants": 695
  },
  "foods": [
   {
@@ -24984,6 +24984,6124 @@
     "iron": null
    },
    "brand": "Dunkin'"
+  },
+  {
+   "name": "Meatloaf",
+   "kw": [
+    "homemade",
+    "meat",
+    "loaf",
+    "beef",
+    "dinner"
+   ],
+   "per100": {
+    "kcal": 212.39,
+    "p": 14.16,
+    "c": 3.54,
+    "f": 15.93
+   },
+   "portion": {
+    "grams": 113,
+    "unit": "1 slice"
+   },
+   "perPortion": {
+    "kcal": 240,
+    "p": 16,
+    "c": 4,
+    "f": 18,
+    "fiber": null,
+    "sugar": null,
+    "satfat": 6,
+    "sodium": 390,
+    "potassium": null,
+    "chol": 55,
+    "calcium": null,
+    "iron": 1.1
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Spaghetti with Meat Sauce",
+   "kw": [
+    "homemade",
+    "pasta",
+    "spaghetti",
+    "bolognese",
+    "meat",
+    "sauce"
+   ],
+   "per100": {
+    "kcal": 125.07,
+    "p": 5.89,
+    "c": 19.2,
+    "f": 2.61
+   },
+   "portion": {
+    "grams": 375,
+    "unit": "1.5 cups"
+   },
+   "perPortion": {
+    "kcal": 469,
+    "p": 22.1,
+    "c": 72,
+    "f": 9.8,
+    "fiber": 6,
+    "sugar": 9.2,
+    "satfat": 2.9,
+    "sodium": 746,
+    "potassium": 656,
+    "chol": 34,
+    "calcium": 60,
+    "iron": 4.5
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Beef Chili",
+   "kw": [
+    "homemade",
+    "chili",
+    "beef",
+    "beans"
+   ],
+   "per100": {
+    "kcal": 122.83,
+    "p": 6.73,
+    "c": 12.52,
+    "f": 5.08
+   },
+   "portion": {
+    "grams": 254,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 312,
+    "p": 17.1,
+    "c": 31.8,
+    "f": 12.9,
+    "fiber": 7.9,
+    "sugar": 4.5,
+    "satfat": 5.6,
+    "sodium": 1168,
+    "potassium": 645,
+    "chol": 36,
+    "calcium": 173,
+    "iron": 3.3
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Chicken Pot Pie",
+   "kw": [
+    "homemade",
+    "pot",
+    "pie",
+    "chicken",
+    "pie"
+   ],
+   "per100": {
+    "kcal": 223.0,
+    "p": 6.0,
+    "c": 19.67,
+    "f": 13.4
+   },
+   "portion": {
+    "grams": 300,
+    "unit": "1 serving"
+   },
+   "perPortion": {
+    "kcal": 669,
+    "p": 18,
+    "c": 59,
+    "f": 40.2,
+    "fiber": 2.4,
+    "sugar": 10.8,
+    "satfat": 13.4,
+    "sodium": 1185,
+    "potassium": 354,
+    "chol": 57,
+    "calcium": 46,
+    "iron": 2.8
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Beef Stew",
+   "kw": [
+    "homemade",
+    "beef",
+    "stew"
+   ],
+   "per100": {
+    "kcal": 111.6,
+    "p": 7.64,
+    "c": 8.84,
+    "f": 5.28
+   },
+   "portion": {
+    "grams": 250,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 279,
+    "p": 19.1,
+    "c": 22.1,
+    "f": 13.2,
+    "fiber": 1.5,
+    "sugar": 3,
+    "satfat": 5.9,
+    "sodium": 690,
+    "potassium": 632,
+    "chol": 60,
+    "calcium": 68,
+    "iron": 3
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Tuna Noodle Casserole",
+   "kw": [
+    "homemade",
+    "tuna",
+    "casserole",
+    "noodles"
+   ],
+   "per100": {
+    "kcal": 149.11,
+    "p": 8.97,
+    "c": 14.15,
+    "f": 6.21
+   },
+   "portion": {
+    "grams": 224,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 334,
+    "p": 20.1,
+    "c": 31.7,
+    "f": 13.9,
+    "fiber": 2,
+    "sugar": 5.3,
+    "satfat": 6.2,
+    "sodium": 473,
+    "potassium": 399,
+    "chol": 69,
+    "calcium": 125,
+    "iron": 2.8
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Chicken and Dumplings",
+   "kw": [
+    "homemade",
+    "chicken",
+    "dumplings"
+   ],
+   "per100": {
+    "kcal": 143.85,
+    "p": 15.7,
+    "c": 8.03,
+    "f": 5.53
+   },
+   "portion": {
+    "grams": 244,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 351,
+    "p": 38.3,
+    "c": 19.6,
+    "f": 13.5,
+    "fiber": 0.7,
+    "sugar": 1.1,
+    "satfat": 3.5,
+    "sodium": 1191,
+    "potassium": 429,
+    "chol": 149,
+    "calcium": 122,
+    "iron": 2.4
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Beef Stroganoff with Noodles",
+   "kw": [
+    "homemade",
+    "stroganoff",
+    "beef",
+    "noodles"
+   ],
+   "per100": {
+    "kcal": 128.12,
+    "p": 7.7,
+    "c": 8.87,
+    "f": 6.88
+   },
+   "portion": {
+    "grams": 256,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 328,
+    "p": 19.7,
+    "c": 22.7,
+    "f": 17.6,
+    "fiber": 1.8,
+    "sugar": null,
+    "satfat": 5.9,
+    "sodium": 806,
+    "potassium": 376,
+    "chol": 77,
+    "calcium": 74,
+    "iron": 2
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Shepherd's Pie",
+   "kw": [
+    "homemade",
+    "shepherds",
+    "pie",
+    "cottage",
+    "pie"
+   ],
+   "per100": {
+    "kcal": 123.05,
+    "p": 7.65,
+    "c": 8.72,
+    "f": 6.3
+   },
+   "portion": {
+    "grams": 243,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 299,
+    "p": 18.6,
+    "c": 21.2,
+    "f": 15.3,
+    "fiber": 3.7,
+    "sugar": 4.6,
+    "satfat": 6.5,
+    "sodium": 642,
+    "potassium": 608,
+    "chol": 66,
+    "calcium": 63,
+    "iron": 2.3
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Chicken Noodle Soup",
+   "kw": [
+    "homemade",
+    "chicken",
+    "soup",
+    "noodle"
+   ],
+   "per100": {
+    "kcal": 61.34,
+    "p": 4.08,
+    "c": 6.13,
+    "f": 2.06
+   },
+   "portion": {
+    "grams": 238,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 146,
+    "p": 9.7,
+    "c": 14.6,
+    "f": 4.9,
+    "fiber": 1,
+    "sugar": 1.9,
+    "satfat": 1,
+    "sodium": 777,
+    "potassium": 194,
+    "chol": 29,
+    "calcium": 19,
+    "iron": 1
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Mac and Cheese, Homemade",
+   "kw": [
+    "homemade",
+    "macaroni",
+    "cheese",
+    "mac",
+    "n",
+    "cheese"
+   ],
+   "per100": {
+    "kcal": 223.04,
+    "p": 8.7,
+    "c": 23.09,
+    "f": 10.52
+   },
+   "portion": {
+    "grams": 230,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 513,
+    "p": 20,
+    "c": 53.1,
+    "f": 24.2,
+    "fiber": 2.8,
+    "sugar": 5.6,
+    "satfat": 11.8,
+    "sodium": 823,
+    "potassium": 237,
+    "chol": 58,
+    "calcium": 391,
+    "iron": 2.4
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Beef Lasagna",
+   "kw": [
+    "homemade",
+    "lasagna",
+    "beef",
+    "pasta"
+   ],
+   "per100": {
+    "kcal": 206.03,
+    "p": 13.62,
+    "c": 13.1,
+    "f": 10.91
+   },
+   "portion": {
+    "grams": 232,
+    "unit": "1 piece"
+   },
+   "perPortion": {
+    "kcal": 478,
+    "p": 31.6,
+    "c": 30.4,
+    "f": 25.3,
+    "fiber": 2.6,
+    "sugar": 3.4,
+    "satfat": 13.1,
+    "sodium": 965,
+    "potassium": 390,
+    "chol": 100,
+    "calcium": 631,
+    "iron": 2.1
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Sloppy Joe",
+   "kw": [
+    "homemade",
+    "sloppy",
+    "joe",
+    "sandwich",
+    "beef"
+   ],
+   "per100": {
+    "kcal": 184.86,
+    "p": 11.3,
+    "c": 19.95,
+    "f": 6.43
+   },
+   "portion": {
+    "grams": 185,
+    "unit": "1 sandwich"
+   },
+   "perPortion": {
+    "kcal": 342,
+    "p": 20.9,
+    "c": 36.9,
+    "f": 11.9,
+    "fiber": 2,
+    "sugar": 9.1,
+    "satfat": 4.1,
+    "sodium": 666,
+    "potassium": 429,
+    "chol": 48,
+    "calcium": 109,
+    "iron": 4.1
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Chicken Alfredo Pasta",
+   "kw": [
+    "homemade",
+    "alfredo",
+    "chicken",
+    "pasta"
+   ],
+   "per100": {
+    "kcal": 156.8,
+    "p": 6.32,
+    "c": 16.68,
+    "f": 7.04
+   },
+   "portion": {
+    "grams": 250,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 392,
+    "p": 15.8,
+    "c": 41.7,
+    "f": 17.6,
+    "fiber": 2.3,
+    "sugar": 1.6,
+    "satfat": 9,
+    "sodium": 625,
+    "potassium": 162,
+    "chol": 65,
+    "calcium": 78,
+    "iron": 1.9
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Stuffed Bell Peppers",
+   "kw": [
+    "homemade",
+    "stuffed",
+    "peppers",
+    "beef",
+    "rice"
+   ],
+   "per100": {
+    "kcal": 177.85,
+    "p": 7.82,
+    "c": 9.93,
+    "f": 11.64
+   },
+   "portion": {
+    "grams": 298,
+    "unit": "1 pepper"
+   },
+   "perPortion": {
+    "kcal": 530,
+    "p": 23.3,
+    "c": 29.6,
+    "f": 34.7,
+    "fiber": 2.1,
+    "sugar": 6.6,
+    "satfat": 10.4,
+    "sodium": 954,
+    "potassium": 518,
+    "chol": 146,
+    "calcium": 202,
+    "iron": 2.8
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Chicken Parmesan",
+   "kw": [
+    "homemade",
+    "chicken",
+    "parm",
+    "parmesan"
+   ],
+   "per100": {
+    "kcal": 204.12,
+    "p": 16.18,
+    "c": 10.94,
+    "f": 10.65
+   },
+   "portion": {
+    "grams": 170,
+    "unit": "1 piece"
+   },
+   "perPortion": {
+    "kcal": 347,
+    "p": 27.5,
+    "c": 18.6,
+    "f": 18.1,
+    "fiber": 1.5,
+    "sugar": 4.7,
+    "satfat": 4.3,
+    "sodium": 911,
+    "potassium": 498,
+    "chol": 92,
+    "calcium": 180,
+    "iron": 1.2
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Beef Pot Roast with Vegetables",
+   "kw": [
+    "homemade",
+    "pot",
+    "roast",
+    "beef",
+    "vegetables"
+   ],
+   "per100": {
+    "kcal": 95.96,
+    "p": 10.1,
+    "c": 9.09,
+    "f": 2.53
+   },
+   "portion": {
+    "grams": 198,
+    "unit": "1 serving"
+   },
+   "perPortion": {
+    "kcal": 190,
+    "p": 20,
+    "c": 18,
+    "f": 5,
+    "fiber": 4,
+    "sugar": 4,
+    "satfat": 1.5,
+    "sodium": 810,
+    "potassium": null,
+    "chol": 50,
+    "calcium": 40,
+    "iron": 2
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Chicken Fried Rice",
+   "kw": [
+    "homemade",
+    "fried",
+    "rice",
+    "chicken"
+   ],
+   "per100": {
+    "kcal": 173.23,
+    "p": 7.27,
+    "c": 27.63,
+    "f": 3.64
+   },
+   "portion": {
+    "grams": 198,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 343,
+    "p": 14.4,
+    "c": 54.7,
+    "f": 7.2,
+    "fiber": 1.8,
+    "sugar": 1.1,
+    "satfat": 1.3,
+    "sodium": 711,
+    "potassium": 198,
+    "chol": 63,
+    "calcium": 24,
+    "iron": 1
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Vegetable Beef Soup",
+   "kw": [
+    "homemade",
+    "vegetable",
+    "beef",
+    "soup"
+   ],
+   "per100": {
+    "kcal": 69.04,
+    "p": 7.91,
+    "c": 4.56,
+    "f": 2.22
+   },
+   "portion": {
+    "grams": 239,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 165,
+    "p": 18.9,
+    "c": 10.9,
+    "f": 5.3,
+    "fiber": 2.9,
+    "sugar": 4.2,
+    "satfat": 1.8,
+    "sodium": 803,
+    "potassium": 476,
+    "chol": 48,
+    "calcium": 55,
+    "iron": 2.3
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Chicken Enchilada",
+   "kw": [
+    "homemade",
+    "enchilada",
+    "chicken",
+    "mexican"
+   ],
+   "per100": {
+    "kcal": 178.0,
+    "p": 10.0,
+    "c": 14.67,
+    "f": 9.0
+   },
+   "portion": {
+    "grams": 150,
+    "unit": "1 enchilada"
+   },
+   "perPortion": {
+    "kcal": 267,
+    "p": 15,
+    "c": 22,
+    "f": 13.5,
+    "fiber": 3.5,
+    "sugar": 1.2,
+    "satfat": 4.8,
+    "sodium": 689,
+    "potassium": null,
+    "chol": null,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Homemade"
+  },
+  {
+   "name": "Green Beans, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "green",
+    "beans",
+    "vegetables"
+   ],
+   "per100": {
+    "kcal": 15.0,
+    "p": 0.75,
+    "c": 3.25,
+    "f": 0.17
+   },
+   "portion": {
+    "grams": 120,
+    "unit": "1/2 cup"
+   },
+   "perPortion": {
+    "kcal": 18,
+    "p": 0.9,
+    "c": 3.9,
+    "f": 0.2,
+    "fiber": 1.8,
+    "sugar": 1.5,
+    "satfat": 0.04,
+    "sodium": 230,
+    "potassium": 110,
+    "chol": 0,
+    "calcium": 35,
+    "iron": 1.2
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Corn, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "corn",
+    "sweet",
+    "corn",
+    "kernels"
+   ],
+   "per100": {
+    "kcal": 67.07,
+    "p": 2.44,
+    "c": 14.63,
+    "f": 1.22
+   },
+   "portion": {
+    "grams": 82,
+    "unit": "1/2 cup, drained"
+   },
+   "perPortion": {
+    "kcal": 55,
+    "p": 2,
+    "c": 12,
+    "f": 1,
+    "fiber": 1.6,
+    "sugar": 3.5,
+    "satfat": 0.2,
+    "sodium": 168,
+    "potassium": 110,
+    "chol": 0,
+    "calcium": 4,
+    "iron": 0.2
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Peas, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "peas",
+    "green",
+    "peas",
+    "sweet",
+    "peas"
+   ],
+   "per100": {
+    "kcal": 58.06,
+    "p": 2.98,
+    "c": 10.56,
+    "f": 0.48
+   },
+   "portion": {
+    "grams": 124,
+    "unit": "1/2 cup"
+   },
+   "perPortion": {
+    "kcal": 72,
+    "p": 3.7,
+    "c": 13.1,
+    "f": 0.6,
+    "fiber": 4.1,
+    "sugar": 4,
+    "satfat": 0.11,
+    "sodium": 229,
+    "potassium": 130,
+    "chol": 0,
+    "calcium": 20,
+    "iron": 1.6
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Carrots, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "carrots",
+    "sliced"
+   ],
+   "per100": {
+    "kcal": 24.66,
+    "p": 0.68,
+    "c": 5.62,
+    "f": 0.14
+   },
+   "portion": {
+    "grams": 73,
+    "unit": "1/2 cup, drained"
+   },
+   "perPortion": {
+    "kcal": 18,
+    "p": 0.5,
+    "c": 4.1,
+    "f": 0.1,
+    "fiber": 1.1,
+    "sugar": 1.8,
+    "satfat": 0.02,
+    "sodium": 177,
+    "potassium": 131,
+    "chol": 0,
+    "calcium": 19,
+    "iron": 0.5
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Tomatoes, Diced, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "tomatoes",
+    "diced",
+    "tomatoes"
+   ],
+   "per100": {
+    "kcal": 17.89,
+    "p": 0.81,
+    "c": 3.33,
+    "f": 0.49
+   },
+   "portion": {
+    "grams": 123,
+    "unit": "1/2 cup"
+   },
+   "perPortion": {
+    "kcal": 22,
+    "p": 1,
+    "c": 4.1,
+    "f": 0.6,
+    "fiber": null,
+    "sugar": 3.7,
+    "satfat": null,
+    "sodium": 153,
+    "potassium": 243,
+    "chol": null,
+    "calcium": 37,
+    "iron": 0.7
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Tomato Sauce, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "tomato",
+    "sauce"
+   ],
+   "per100": {
+    "kcal": 23.58,
+    "p": 1.22,
+    "c": 5.28,
+    "f": 0.33
+   },
+   "portion": {
+    "grams": 123,
+    "unit": "1/2 cup"
+   },
+   "perPortion": {
+    "kcal": 29,
+    "p": 1.5,
+    "c": 6.5,
+    "f": 0.4,
+    "fiber": 1.8,
+    "sugar": 4.4,
+    "satfat": 0.05,
+    "sodium": 581,
+    "potassium": 364,
+    "chol": 0,
+    "calcium": 17,
+    "iron": 1.2
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Beets, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "beets",
+    "sliced"
+   ],
+   "per100": {
+    "kcal": 30.59,
+    "p": 0.94,
+    "c": 7.18,
+    "f": 0.12
+   },
+   "portion": {
+    "grams": 85,
+    "unit": "1/2 cup, drained"
+   },
+   "perPortion": {
+    "kcal": 26,
+    "p": 0.8,
+    "c": 6.1,
+    "f": 0.1,
+    "fiber": 1.5,
+    "sugar": 4.7,
+    "satfat": 0.02,
+    "sodium": 165,
+    "potassium": 126,
+    "chol": 0,
+    "calcium": 13,
+    "iron": 1.5
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Spinach, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "spinach",
+    "leafy",
+    "greens"
+   ],
+   "per100": {
+    "kcal": 23.36,
+    "p": 2.8,
+    "c": 3.36,
+    "f": 0.47
+   },
+   "portion": {
+    "grams": 107,
+    "unit": "1/2 cup, drained"
+   },
+   "perPortion": {
+    "kcal": 25,
+    "p": 3,
+    "c": 3.6,
+    "f": 0.5,
+    "fiber": 2.6,
+    "sugar": 0.4,
+    "satfat": 0.1,
+    "sodium": 345,
+    "potassium": 372,
+    "chol": 0,
+    "calcium": 136,
+    "iron": 2.4
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Mushrooms, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "mushrooms"
+   ],
+   "per100": {
+    "kcal": 25.64,
+    "p": 1.92,
+    "c": 5.13,
+    "f": 0.26
+   },
+   "portion": {
+    "grams": 78,
+    "unit": "1/2 cup, drained"
+   },
+   "perPortion": {
+    "kcal": 20,
+    "p": 1.5,
+    "c": 4,
+    "f": 0.2,
+    "fiber": 1.9,
+    "sugar": 1.7,
+    "satfat": 0.03,
+    "sodium": 332,
+    "potassium": 101,
+    "chol": 0,
+    "calcium": 9,
+    "iron": 0.6
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Chickpeas, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "chickpeas",
+    "garbanzo",
+    "beans"
+   ],
+   "per100": {
+    "kcal": 133.33,
+    "p": 7.0,
+    "c": 20.0,
+    "f": 3.11
+   },
+   "portion": {
+    "grams": 90,
+    "unit": "1/2 cup, drained & rinsed"
+   },
+   "perPortion": {
+    "kcal": 120,
+    "p": 6.3,
+    "c": 18,
+    "f": 2.8,
+    "fiber": 5.3,
+    "sugar": null,
+    "satfat": null,
+    "sodium": 182,
+    "potassium": 123,
+    "chol": null,
+    "calcium": 36,
+    "iron": 0.9
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Black Beans, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "black",
+    "beans"
+   ],
+   "per100": {
+    "kcal": 115.56,
+    "p": 6.89,
+    "c": 20.0,
+    "f": 1.22
+   },
+   "portion": {
+    "grams": 90,
+    "unit": "1/2 cup, drained & rinsed"
+   },
+   "perPortion": {
+    "kcal": 104,
+    "p": 6.2,
+    "c": 18,
+    "f": 1.1,
+    "fiber": 6,
+    "sugar": null,
+    "satfat": null,
+    "sodium": 196,
+    "potassium": 228,
+    "chol": null,
+    "calcium": 39,
+    "iron": 1.5
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Kidney Beans, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "kidney",
+    "beans",
+    "red",
+    "beans"
+   ],
+   "per100": {
+    "kcal": 123.33,
+    "p": 7.78,
+    "c": 21.11,
+    "f": 1.22
+   },
+   "portion": {
+    "grams": 90,
+    "unit": "1/2 cup, drained & rinsed"
+   },
+   "perPortion": {
+    "kcal": 111,
+    "p": 7,
+    "c": 19,
+    "f": 1.1,
+    "fiber": 6.3,
+    "sugar": null,
+    "satfat": null,
+    "sodium": 153,
+    "potassium": 204,
+    "chol": null,
+    "calcium": 51,
+    "iron": 1.3
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Pinto Beans, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "pinto",
+    "beans"
+   ],
+   "per100": {
+    "kcal": 113.33,
+    "p": 6.67,
+    "c": 20.0,
+    "f": 1.22
+   },
+   "portion": {
+    "grams": 90,
+    "unit": "1/2 cup, drained & rinsed"
+   },
+   "perPortion": {
+    "kcal": 102,
+    "p": 6,
+    "c": 18,
+    "f": 1.1,
+    "fiber": 6.4,
+    "sugar": null,
+    "satfat": null,
+    "sodium": 181,
+    "potassium": 189,
+    "chol": null,
+    "calcium": 50,
+    "iron": 1.2
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Cannellini Beans, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "cannellini",
+    "beans",
+    "white",
+    "kidney",
+    "beans"
+   ],
+   "per100": {
+    "kcal": 112.22,
+    "p": 7.44,
+    "c": 18.89,
+    "f": 1.22
+   },
+   "portion": {
+    "grams": 90,
+    "unit": "1/2 cup, drained & rinsed"
+   },
+   "perPortion": {
+    "kcal": 101,
+    "p": 6.7,
+    "c": 17,
+    "f": 1.1,
+    "fiber": 6.1,
+    "sugar": null,
+    "satfat": null,
+    "sodium": 148,
+    "potassium": 183,
+    "chol": null,
+    "calcium": 62,
+    "iron": 1.3
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Baked Beans, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "baked",
+    "beans"
+   ],
+   "per100": {
+    "kcal": 93.7,
+    "p": 4.72,
+    "c": 21.26,
+    "f": 0.37
+   },
+   "portion": {
+    "grams": 127,
+    "unit": "1/2 cup"
+   },
+   "perPortion": {
+    "kcal": 119,
+    "p": 6,
+    "c": 27,
+    "f": 0.47,
+    "fiber": 5.2,
+    "sugar": 10,
+    "satfat": 0.09,
+    "sodium": 436,
+    "potassium": 284,
+    "chol": 0,
+    "calcium": 43,
+    "iron": 1.5
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Refried Beans, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "refried",
+    "beans",
+    "mexican"
+   ],
+   "per100": {
+    "kcal": 89.92,
+    "p": 4.96,
+    "c": 13.45,
+    "f": 2.02
+   },
+   "portion": {
+    "grams": 119,
+    "unit": "1/2 cup"
+   },
+   "perPortion": {
+    "kcal": 107,
+    "p": 5.9,
+    "c": 16,
+    "f": 2.4,
+    "fiber": 4.4,
+    "sugar": 0.6,
+    "satfat": 0.75,
+    "sodium": 440,
+    "potassium": 380,
+    "chol": 0,
+    "calcium": 35,
+    "iron": 1.7
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Chicken Breast, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "chicken",
+    "breast",
+    "chunk",
+    "chicken"
+   ],
+   "per100": {
+    "kcal": 105.26,
+    "p": 23.68,
+    "c": 0.0,
+    "f": 1.32
+   },
+   "portion": {
+    "grams": 76,
+    "unit": "1 can, drained"
+   },
+   "perPortion": {
+    "kcal": 80,
+    "p": 18,
+    "c": 0,
+    "f": 1,
+    "fiber": 0,
+    "sugar": 0,
+    "satfat": 0,
+    "sodium": 360,
+    "potassium": 70,
+    "chol": 60,
+    "calcium": 20,
+    "iron": 0
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Salmon, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "salmon",
+    "pink",
+    "salmon",
+    "fish"
+   ],
+   "per100": {
+    "kcal": 137.65,
+    "p": 23.06,
+    "c": 0.0,
+    "f": 5.06
+   },
+   "portion": {
+    "grams": 85,
+    "unit": "3 oz, drained"
+   },
+   "perPortion": {
+    "kcal": 117,
+    "p": 19.6,
+    "c": 0,
+    "f": 4.3,
+    "fiber": 0,
+    "sugar": 0,
+    "satfat": 0.8,
+    "sodium": 324,
+    "potassium": 283,
+    "chol": 71,
+    "calcium": 241,
+    "iron": 0.65
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Sardines in Olive Oil, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "sardines",
+    "olive",
+    "oil",
+    "fish"
+   ],
+   "per100": {
+    "kcal": 207.61,
+    "p": 24.67,
+    "c": 0.0,
+    "f": 11.41
+   },
+   "portion": {
+    "grams": 92,
+    "unit": "1 can, drained"
+   },
+   "perPortion": {
+    "kcal": 191,
+    "p": 22.7,
+    "c": 0,
+    "f": 10.5,
+    "fiber": 0,
+    "sugar": 0,
+    "satfat": 1.4,
+    "sodium": 282,
+    "potassium": 365,
+    "chol": 131,
+    "calcium": 351,
+    "iron": 2.7
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Peaches, Canned in Juice",
+   "kw": [
+    "canned",
+    "pantry",
+    "peaches",
+    "fruit",
+    "in",
+    "juice"
+   ],
+   "per100": {
+    "kcal": 44.35,
+    "p": 0.65,
+    "c": 11.61,
+    "f": 0.03
+   },
+   "portion": {
+    "grams": 124,
+    "unit": "1/2 cup"
+   },
+   "perPortion": {
+    "kcal": 55,
+    "p": 0.8,
+    "c": 14.4,
+    "f": 0.04,
+    "fiber": 1.6,
+    "sugar": 12.8,
+    "satfat": 0,
+    "sodium": 5,
+    "potassium": 159,
+    "chol": 0,
+    "calcium": 7,
+    "iron": 0.3
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Pears, Canned in Juice",
+   "kw": [
+    "canned",
+    "pantry",
+    "pears",
+    "fruit",
+    "in",
+    "juice"
+   ],
+   "per100": {
+    "kcal": 50.0,
+    "p": 0.32,
+    "c": 12.9,
+    "f": 0.08
+   },
+   "portion": {
+    "grams": 124,
+    "unit": "1/2 cup"
+   },
+   "perPortion": {
+    "kcal": 62,
+    "p": 0.4,
+    "c": 16,
+    "f": 0.1,
+    "fiber": 2,
+    "sugar": 12,
+    "satfat": 0,
+    "sodium": 5,
+    "potassium": 119,
+    "chol": 0,
+    "calcium": 11,
+    "iron": 0.4
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Pineapple, Canned in Juice",
+   "kw": [
+    "canned",
+    "pantry",
+    "pineapple",
+    "fruit",
+    "in",
+    "juice"
+   ],
+   "per100": {
+    "kcal": 60.0,
+    "p": 0.4,
+    "c": 15.68,
+    "f": 0.08
+   },
+   "portion": {
+    "grams": 125,
+    "unit": "1/2 cup"
+   },
+   "perPortion": {
+    "kcal": 75,
+    "p": 0.5,
+    "c": 19.6,
+    "f": 0.1,
+    "fiber": 1,
+    "sugar": 18.1,
+    "satfat": 0,
+    "sodium": 1,
+    "potassium": 152,
+    "chol": 0,
+    "calcium": 18,
+    "iron": 0.4
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Mandarin Oranges, Canned in Juice",
+   "kw": [
+    "canned",
+    "pantry",
+    "mandarin",
+    "oranges",
+    "tangerines",
+    "fruit"
+   ],
+   "per100": {
+    "kcal": 36.8,
+    "p": 0.64,
+    "c": 9.6,
+    "f": 0.0
+   },
+   "portion": {
+    "grams": 125,
+    "unit": "1/2 cup"
+   },
+   "perPortion": {
+    "kcal": 46,
+    "p": 0.8,
+    "c": 12,
+    "f": 0,
+    "fiber": 0.9,
+    "sugar": 11,
+    "satfat": 0,
+    "sodium": 6,
+    "potassium": 166,
+    "chol": 0,
+    "calcium": 14,
+    "iron": 0.3
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Fruit Cocktail, Canned in Juice",
+   "kw": [
+    "canned",
+    "pantry",
+    "fruit",
+    "cocktail",
+    "mixed",
+    "fruit"
+   ],
+   "per100": {
+    "kcal": 46.22,
+    "p": 0.42,
+    "c": 11.85,
+    "f": 0.0
+   },
+   "portion": {
+    "grams": 119,
+    "unit": "1/2 cup"
+   },
+   "perPortion": {
+    "kcal": 55,
+    "p": 0.5,
+    "c": 14.1,
+    "f": 0,
+    "fiber": 1.2,
+    "sugar": 12.9,
+    "satfat": 0,
+    "sodium": 5,
+    "potassium": 113,
+    "chol": 0,
+    "calcium": 9,
+    "iron": 0.25
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Pumpkin Puree, Canned",
+   "kw": [
+    "canned",
+    "pantry",
+    "pumpkin",
+    "puree"
+   ],
+   "per100": {
+    "kcal": 34.15,
+    "p": 1.14,
+    "c": 8.13,
+    "f": 0.24
+   },
+   "portion": {
+    "grams": 123,
+    "unit": "1/2 cup"
+   },
+   "perPortion": {
+    "kcal": 42,
+    "p": 1.4,
+    "c": 10,
+    "f": 0.3,
+    "fiber": 3.6,
+    "sugar": 4.1,
+    "satfat": 0.2,
+    "sodium": 6,
+    "potassium": 253,
+    "chol": 0,
+    "calcium": 32,
+    "iron": 1.7
+   },
+   "brand": "Pantry"
+  },
+  {
+   "name": "Broccoli Florets, Frozen",
+   "kw": [
+    "frozen",
+    "broccoli",
+    "florets",
+    "vegetables"
+   ],
+   "per100": {
+    "kcal": 28.26,
+    "p": 3.1,
+    "c": 5.33,
+    "f": 0.11
+   },
+   "portion": {
+    "grams": 184,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 52,
+    "p": 5.7,
+    "c": 9.8,
+    "f": 0.2,
+    "fiber": 5.5,
+    "sugar": 2.7,
+    "satfat": 0,
+    "sodium": 20,
+    "potassium": 261,
+    "chol": 0,
+    "calcium": 61,
+    "iron": 1.1
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Green Beans, Frozen",
+   "kw": [
+    "frozen",
+    "green",
+    "beans",
+    "vegetables"
+   ],
+   "per100": {
+    "kcal": 28.15,
+    "p": 1.48,
+    "c": 6.44,
+    "f": 0.15
+   },
+   "portion": {
+    "grams": 135,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 38,
+    "p": 2,
+    "c": 8.7,
+    "f": 0.2,
+    "fiber": 4.1,
+    "sugar": 1.7,
+    "satfat": 0.1,
+    "sodium": 12,
+    "potassium": 170,
+    "chol": 0,
+    "calcium": 66,
+    "iron": 1.2
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Corn, Frozen",
+   "kw": [
+    "frozen",
+    "corn",
+    "sweet",
+    "corn",
+    "kernels",
+    "vegetables"
+   ],
+   "per100": {
+    "kcal": 81.21,
+    "p": 2.55,
+    "c": 19.27,
+    "f": 0.67
+   },
+   "portion": {
+    "grams": 165,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 134,
+    "p": 4.2,
+    "c": 31.8,
+    "f": 1.1,
+    "fiber": 4,
+    "sugar": 5.1,
+    "satfat": 0.2,
+    "sodium": 2,
+    "potassium": 384,
+    "chol": 0,
+    "calcium": 5,
+    "iron": 0.8
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Peas, Frozen",
+   "kw": [
+    "frozen",
+    "peas",
+    "green",
+    "peas",
+    "vegetables"
+   ],
+   "per100": {
+    "kcal": 78.12,
+    "p": 5.12,
+    "c": 14.19,
+    "f": 0.25
+   },
+   "portion": {
+    "grams": 160,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 125,
+    "p": 8.2,
+    "c": 22.7,
+    "f": 0.4,
+    "fiber": 7.2,
+    "sugar": 7,
+    "satfat": 0.1,
+    "sodium": 301,
+    "potassium": 176,
+    "chol": 0,
+    "calcium": 38,
+    "iron": 2.4
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Mixed Vegetables, Frozen",
+   "kw": [
+    "frozen",
+    "mixed",
+    "vegetables",
+    "veg",
+    "blend"
+   ],
+   "per100": {
+    "kcal": 65.0,
+    "p": 2.83,
+    "c": 13.06,
+    "f": 0.17
+   },
+   "portion": {
+    "grams": 180,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 117,
+    "p": 5.1,
+    "c": 23.5,
+    "f": 0.3,
+    "fiber": 7.9,
+    "sugar": 5.6,
+    "satfat": 0.1,
+    "sodium": 272,
+    "potassium": 302,
+    "chol": 0,
+    "calcium": 45,
+    "iron": 1.5
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Cauliflower, Frozen",
+   "kw": [
+    "frozen",
+    "cauliflower",
+    "vegetables"
+   ],
+   "per100": {
+    "kcal": 18.89,
+    "p": 1.61,
+    "c": 3.78,
+    "f": 0.22
+   },
+   "portion": {
+    "grams": 180,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 34,
+    "p": 2.9,
+    "c": 6.8,
+    "f": 0.4,
+    "fiber": 4.9,
+    "sugar": 1.9,
+    "satfat": 0.1,
+    "sodium": 32,
+    "potassium": 250,
+    "chol": 0,
+    "calcium": 31,
+    "iron": 0.7
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Spinach, Frozen",
+   "kw": [
+    "frozen",
+    "spinach",
+    "leafy",
+    "greens"
+   ],
+   "per100": {
+    "kcal": 34.21,
+    "p": 4.0,
+    "c": 4.79,
+    "f": 0.89
+   },
+   "portion": {
+    "grams": 190,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 65,
+    "p": 7.6,
+    "c": 9.1,
+    "f": 1.7,
+    "fiber": 7,
+    "sugar": 1,
+    "satfat": 0.3,
+    "sodium": 184,
+    "potassium": 574,
+    "chol": 0,
+    "calcium": 291,
+    "iron": 3.7
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Brussels Sprouts, Frozen",
+   "kw": [
+    "frozen",
+    "brussels",
+    "sprouts",
+    "vegetables"
+   ],
+   "per100": {
+    "kcal": 41.94,
+    "p": 3.61,
+    "c": 8.32,
+    "f": 0.39
+   },
+   "portion": {
+    "grams": 155,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 65,
+    "p": 5.6,
+    "c": 12.9,
+    "f": 0.6,
+    "fiber": 6.4,
+    "sugar": 3.2,
+    "satfat": 0.1,
+    "sodium": 25,
+    "potassium": 450,
+    "chol": 0,
+    "calcium": 40,
+    "iron": 0.7
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Edamame, Frozen",
+   "kw": [
+    "frozen",
+    "edamame",
+    "soybeans",
+    "snack"
+   ],
+   "per100": {
+    "kcal": 120.51,
+    "p": 11.79,
+    "c": 8.85,
+    "f": 5.13
+   },
+   "portion": {
+    "grams": 78,
+    "unit": "1/2 cup shelled"
+   },
+   "perPortion": {
+    "kcal": 94,
+    "p": 9.2,
+    "c": 6.9,
+    "f": 4,
+    "fiber": 4,
+    "sugar": 1.7,
+    "satfat": 0.5,
+    "sodium": 5,
+    "potassium": 338,
+    "chol": 0,
+    "calcium": 49,
+    "iron": 1.8
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Stir-Fry Vegetables, Frozen",
+   "kw": [
+    "frozen",
+    "stir",
+    "fry",
+    "vegetables",
+    "blend",
+    "asian"
+   ],
+   "per100": {
+    "kcal": 42.11,
+    "p": 2.11,
+    "c": 8.42,
+    "f": 0.0
+   },
+   "portion": {
+    "grams": 95,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 40,
+    "p": 2,
+    "c": 8,
+    "f": 0,
+    "fiber": 2,
+    "sugar": 3,
+    "satfat": 0,
+    "sodium": 20,
+    "potassium": 220,
+    "chol": 0,
+    "calcium": 30,
+    "iron": 1
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Strawberries, Frozen",
+   "kw": [
+    "frozen",
+    "strawberries",
+    "fruit",
+    "unsweetened"
+   ],
+   "per100": {
+    "kcal": 34.9,
+    "p": 0.4,
+    "c": 9.13,
+    "f": 0.13
+   },
+   "portion": {
+    "grams": 149,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 52,
+    "p": 0.6,
+    "c": 13.6,
+    "f": 0.2,
+    "fiber": 3.1,
+    "sugar": 6.8,
+    "satfat": 0,
+    "sodium": 3,
+    "potassium": 221,
+    "chol": 0,
+    "calcium": 24,
+    "iron": 1.1
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Blueberries, Frozen",
+   "kw": [
+    "frozen",
+    "blueberries",
+    "fruit",
+    "unsweetened"
+   ],
+   "per100": {
+    "kcal": 50.97,
+    "p": 0.45,
+    "c": 12.19,
+    "f": 0.65
+   },
+   "portion": {
+    "grams": 155,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 79,
+    "p": 0.7,
+    "c": 18.9,
+    "f": 1,
+    "fiber": 4.2,
+    "sugar": 13.1,
+    "satfat": 0.1,
+    "sodium": 2,
+    "potassium": 84,
+    "chol": 0,
+    "calcium": 12,
+    "iron": 0.3
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Mango, Frozen",
+   "kw": [
+    "frozen",
+    "mango",
+    "chunks",
+    "fruit"
+   ],
+   "per100": {
+    "kcal": 60.0,
+    "p": 0.8,
+    "c": 15.0,
+    "f": 0.4
+   },
+   "portion": {
+    "grams": 150,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 90,
+    "p": 1.2,
+    "c": 22.5,
+    "f": 0.6,
+    "fiber": 2.4,
+    "sugar": 20.5,
+    "satfat": 0.1,
+    "sodium": 2,
+    "potassium": 252,
+    "chol": null,
+    "calcium": null,
+    "iron": 0.2
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Peaches, Frozen",
+   "kw": [
+    "frozen",
+    "peaches",
+    "fruit",
+    "sliced",
+    "unsweetened"
+   ],
+   "per100": {
+    "kcal": 35.71,
+    "p": 0.71,
+    "c": 9.29,
+    "f": 0.0
+   },
+   "portion": {
+    "grams": 140,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 50,
+    "p": 1,
+    "c": 13,
+    "f": 0,
+    "fiber": 2,
+    "sugar": 11,
+    "satfat": 0,
+    "sodium": 0,
+    "potassium": 265,
+    "chol": 0,
+    "calcium": 8,
+    "iron": 0
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Veggie Burger, Frozen",
+   "kw": [
+    "frozen",
+    "veggie",
+    "burger",
+    "patty",
+    "vegetarian"
+   ],
+   "per100": {
+    "kcal": 177.0,
+    "p": 15.7,
+    "c": 14.3,
+    "f": 6.3
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 patty"
+   },
+   "perPortion": {
+    "kcal": 177,
+    "p": 15.7,
+    "c": 14.3,
+    "f": 6.3,
+    "fiber": 4.9,
+    "sugar": 1.1,
+    "satfat": 1.4,
+    "sodium": 569,
+    "potassium": 333,
+    "chol": 5,
+    "calcium": 136,
+    "iron": 2.4
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Fish Sticks, Frozen",
+   "kw": [
+    "frozen",
+    "fish",
+    "sticks",
+    "fish",
+    "fingers"
+   ],
+   "per100": {
+    "kcal": 276.47,
+    "p": 11.06,
+    "c": 21.65,
+    "f": 16.24
+   },
+   "portion": {
+    "grams": 85,
+    "unit": "3 sticks"
+   },
+   "perPortion": {
+    "kcal": 235,
+    "p": 9.4,
+    "c": 18.4,
+    "f": 13.8,
+    "fiber": 1.3,
+    "sugar": 1.4,
+    "satfat": 3.2,
+    "sodium": 342,
+    "potassium": 157,
+    "chol": 24,
+    "calcium": 14,
+    "iron": 0.7
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "French Fries, Frozen",
+   "kw": [
+    "frozen",
+    "french",
+    "fries",
+    "oven",
+    "baked",
+    "potatoes"
+   ],
+   "per100": {
+    "kcal": 157.65,
+    "p": 2.71,
+    "c": 25.53,
+    "f": 5.53
+   },
+   "portion": {
+    "grams": 85,
+    "unit": "1 serving (3 oz)"
+   },
+   "perPortion": {
+    "kcal": 134,
+    "p": 2.3,
+    "c": 21.7,
+    "f": 4.7,
+    "fiber": 1.7,
+    "sugar": 0.3,
+    "satfat": 0.7,
+    "sodium": 275,
+    "potassium": 406,
+    "chol": 0,
+    "calcium": 10,
+    "iron": 0.5
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Tater Tots, Frozen",
+   "kw": [
+    "frozen",
+    "tater",
+    "tots",
+    "potato",
+    "puffs"
+   ],
+   "per100": {
+    "kcal": 190.48,
+    "p": 2.38,
+    "c": 23.81,
+    "f": 9.52
+   },
+   "portion": {
+    "grams": 84,
+    "unit": "about 9 pieces"
+   },
+   "perPortion": {
+    "kcal": 160,
+    "p": 2,
+    "c": 20,
+    "f": 8,
+    "fiber": 2,
+    "sugar": 1,
+    "satfat": 2,
+    "sodium": 330,
+    "potassium": 280,
+    "chol": 0,
+    "calcium": 9,
+    "iron": 0.4
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Pepperoni Pizza, Frozen",
+   "kw": [
+    "frozen",
+    "pizza",
+    "pepperoni",
+    "slice"
+   ],
+   "per100": {
+    "kcal": 274.51,
+    "p": 11.47,
+    "c": 27.84,
+    "f": 13.04
+   },
+   "portion": {
+    "grams": 102,
+    "unit": "1 slice"
+   },
+   "perPortion": {
+    "kcal": 280,
+    "p": 11.7,
+    "c": 28.4,
+    "f": 13.3,
+    "fiber": 2.6,
+    "sugar": 3.6,
+    "satfat": 5.6,
+    "sodium": 514,
+    "potassium": 184,
+    "chol": 21,
+    "calcium": 200,
+    "iron": 2.2
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Beef Burrito, Frozen",
+   "kw": [
+    "frozen",
+    "burrito",
+    "beef",
+    "bean"
+   ],
+   "per100": {
+    "kcal": 238.85,
+    "p": 7.27,
+    "c": 30.86,
+    "f": 9.64
+   },
+   "portion": {
+    "grams": 139,
+    "unit": "1 burrito"
+   },
+   "perPortion": {
+    "kcal": 332,
+    "p": 10.1,
+    "c": 42.9,
+    "f": 13.4,
+    "fiber": 5.8,
+    "sugar": 1,
+    "satfat": 4.1,
+    "sodium": 816,
+    "potassium": 307,
+    "chol": 11,
+    "calcium": 47,
+    "iron": 4.1
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Mac and Cheese, Frozen",
+   "kw": [
+    "frozen",
+    "macaroni",
+    "cheese",
+    "mac",
+    "n",
+    "cheese",
+    "entree"
+   ],
+   "per100": {
+    "kcal": 148.91,
+    "p": 5.62,
+    "c": 17.3,
+    "f": 6.42
+   },
+   "portion": {
+    "grams": 137,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 204,
+    "p": 7.7,
+    "c": 23.7,
+    "f": 8.8,
+    "fiber": 1.5,
+    "sugar": 2.1,
+    "satfat": 3.6,
+    "sodium": 397,
+    "potassium": 130,
+    "chol": 14,
+    "calcium": 156,
+    "iron": 0.8
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Beef Lasagna, Frozen",
+   "kw": [
+    "frozen",
+    "lasagna",
+    "beef",
+    "entree"
+   ],
+   "per100": {
+    "kcal": 114.98,
+    "p": 6.17,
+    "c": 9.69,
+    "f": 5.29
+   },
+   "portion": {
+    "grams": 227,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 261,
+    "p": 14,
+    "c": 22,
+    "f": 12,
+    "fiber": 0.9,
+    "sugar": 4,
+    "satfat": 5,
+    "sodium": 831,
+    "potassium": 250,
+    "chol": 34,
+    "calcium": 170,
+    "iron": 1.7
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Waffles, Frozen",
+   "kw": [
+    "frozen",
+    "waffles",
+    "breakfast",
+    "eggo"
+   ],
+   "per100": {
+    "kcal": 312.12,
+    "p": 7.12,
+    "c": 49.24,
+    "f": 9.55
+   },
+   "portion": {
+    "grams": 66,
+    "unit": "2 waffles"
+   },
+   "perPortion": {
+    "kcal": 206,
+    "p": 4.7,
+    "c": 32.5,
+    "f": 6.3,
+    "fiber": 1.6,
+    "sugar": 3.3,
+    "satfat": 1.1,
+    "sodium": 308,
+    "potassium": 95,
+    "chol": 10,
+    "calcium": 202,
+    "iron": 4.6
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Ice Cream Bar, Frozen",
+   "kw": [
+    "frozen",
+    "ice",
+    "cream",
+    "bar",
+    "chocolate",
+    "covered",
+    "dessert"
+   ],
+   "per100": {
+    "kcal": 330.67,
+    "p": 4.13,
+    "c": 24.53,
+    "f": 24.13
+   },
+   "portion": {
+    "grams": 75,
+    "unit": "1 bar"
+   },
+   "perPortion": {
+    "kcal": 248,
+    "p": 3.1,
+    "c": 18.4,
+    "f": 18.1,
+    "fiber": 0.6,
+    "sugar": 13.7,
+    "satfat": 9.9,
+    "sodium": 51,
+    "potassium": 229,
+    "chol": 21,
+    "calcium": 89,
+    "iron": 0.2
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Ice Cream Sandwich, Frozen",
+   "kw": [
+    "frozen",
+    "ice",
+    "cream",
+    "sandwich",
+    "dessert"
+   ],
+   "per100": {
+    "kcal": 264.0,
+    "p": 4.27,
+    "c": 35.87,
+    "f": 11.87
+   },
+   "portion": {
+    "grams": 75,
+    "unit": "1 sandwich"
+   },
+   "perPortion": {
+    "kcal": 198,
+    "p": 3.2,
+    "c": 26.9,
+    "f": 8.9,
+    "fiber": 1.1,
+    "sugar": 19,
+    "satfat": 4.6,
+    "sodium": 154,
+    "potassium": 152,
+    "chol": 26,
+    "calcium": 78,
+    "iron": 0.8
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Fruit Ice Bar, Frozen",
+   "kw": [
+    "frozen",
+    "fruit",
+    "ice",
+    "bar",
+    "popsicle",
+    "juice",
+    "bar"
+   ],
+   "per100": {
+    "kcal": 106.25,
+    "p": 0.75,
+    "c": 25.38,
+    "f": 0.0
+   },
+   "portion": {
+    "grams": 80,
+    "unit": "1 bar"
+   },
+   "perPortion": {
+    "kcal": 85,
+    "p": 0.6,
+    "c": 20.3,
+    "f": 0,
+    "fiber": 0.4,
+    "sugar": 18.1,
+    "satfat": 0,
+    "sodium": 5,
+    "potassium": 58,
+    "chol": 0,
+    "calcium": 6,
+    "iron": 0.3
+   },
+   "brand": "Frozen"
+  },
+  {
+   "name": "Ketchup",
+   "kw": [
+    "condiment",
+    "ketchup",
+    "catsup",
+    "sauce",
+    "tomato"
+   ],
+   "per100": {
+    "kcal": 111.76,
+    "p": 1.18,
+    "c": 27.06,
+    "f": 0.59
+   },
+   "portion": {
+    "grams": 17,
+    "unit": "1 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 19,
+    "p": 0.2,
+    "c": 4.6,
+    "f": 0.1,
+    "fiber": 0.1,
+    "sugar": 3.7,
+    "satfat": 0,
+    "sodium": 158,
+    "potassium": 45,
+    "chol": 0,
+    "calcium": 2,
+    "iron": 0.1
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Mayonnaise",
+   "kw": [
+    "condiment",
+    "mayonnaise",
+    "mayo",
+    "sandwich",
+    "spread"
+   ],
+   "per100": {
+    "kcal": 678.57,
+    "p": 0.71,
+    "c": 0.71,
+    "f": 75.0
+   },
+   "portion": {
+    "grams": 14,
+    "unit": "1 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 95,
+    "p": 0.1,
+    "c": 0.1,
+    "f": 10.5,
+    "fiber": 0,
+    "sugar": 0.1,
+    "satfat": 1.6,
+    "sodium": 89,
+    "potassium": 3,
+    "chol": 6,
+    "calcium": 1,
+    "iron": 0
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Mayonnaise, Light",
+   "kw": [
+    "condiment",
+    "mayonnaise",
+    "mayo",
+    "light",
+    "spread"
+   ],
+   "per100": {
+    "kcal": 240.0,
+    "p": 0.67,
+    "c": 9.33,
+    "f": 22.0
+   },
+   "portion": {
+    "grams": 15,
+    "unit": "1 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 36,
+    "p": 0.1,
+    "c": 1.4,
+    "f": 3.3,
+    "fiber": 0,
+    "sugar": 0.5,
+    "satfat": 0.5,
+    "sodium": 124,
+    "potassium": 5,
+    "chol": 2,
+    "calcium": 1,
+    "iron": 0
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Mustard, Yellow",
+   "kw": [
+    "condiment",
+    "mustard",
+    "yellow"
+   ],
+   "per100": {
+    "kcal": 60.0,
+    "p": 4.0,
+    "c": 6.0,
+    "f": 3.33
+   },
+   "portion": {
+    "grams": 15,
+    "unit": "1 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 9,
+    "p": 0.6,
+    "c": 0.9,
+    "f": 0.5,
+    "fiber": 0.6,
+    "sugar": 0.1,
+    "satfat": 0,
+    "sodium": 166,
+    "potassium": 23,
+    "chol": 0,
+    "calcium": 9,
+    "iron": 0.2
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "BBQ Sauce",
+   "kw": [
+    "condiment",
+    "bbq",
+    "sauce",
+    "barbecue"
+   ],
+   "per100": {
+    "kcal": 170.59,
+    "p": 0.88,
+    "c": 40.88,
+    "f": 0.59
+   },
+   "portion": {
+    "grams": 34,
+    "unit": "2 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 58,
+    "p": 0.3,
+    "c": 13.9,
+    "f": 0.2,
+    "fiber": 0.3,
+    "sugar": 11.3,
+    "satfat": 0,
+    "sodium": 349,
+    "potassium": 79,
+    "chol": 0,
+    "calcium": 11,
+    "iron": 0.2
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Ranch Dressing",
+   "kw": [
+    "condiment",
+    "ranch",
+    "dressing",
+    "salad",
+    "dip"
+   ],
+   "per100": {
+    "kcal": 430.0,
+    "p": 1.33,
+    "c": 6.0,
+    "f": 44.67
+   },
+   "portion": {
+    "grams": 30,
+    "unit": "2 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 129,
+    "p": 0.4,
+    "c": 1.8,
+    "f": 13.4,
+    "fiber": 0,
+    "sugar": 1.4,
+    "satfat": 2.1,
+    "sodium": 243,
+    "potassium": 19,
+    "chol": 8,
+    "calcium": 8,
+    "iron": 0.1
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Ranch Dressing, Light",
+   "kw": [
+    "condiment",
+    "ranch",
+    "dressing",
+    "light",
+    "salad"
+   ],
+   "per100": {
+    "kcal": 160.0,
+    "p": 1.33,
+    "c": 7.0,
+    "f": 14.0
+   },
+   "portion": {
+    "grams": 30,
+    "unit": "2 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 48,
+    "p": 0.4,
+    "c": 2.1,
+    "f": 4.2,
+    "fiber": 0,
+    "sugar": 1.7,
+    "satfat": 0.6,
+    "sodium": 250,
+    "potassium": 11,
+    "chol": 0,
+    "calcium": 2,
+    "iron": 0
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Italian Dressing",
+   "kw": [
+    "condiment",
+    "italian",
+    "dressing",
+    "salad",
+    "vinaigrette"
+   ],
+   "per100": {
+    "kcal": 241.38,
+    "p": 0.34,
+    "c": 12.07,
+    "f": 21.03
+   },
+   "portion": {
+    "grams": 29,
+    "unit": "2 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 70,
+    "p": 0.1,
+    "c": 3.5,
+    "f": 6.1,
+    "fiber": 0,
+    "sugar": 3.1,
+    "satfat": 0.9,
+    "sodium": 288,
+    "potassium": 24,
+    "chol": 0,
+    "calcium": 4,
+    "iron": 0.1
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Caesar Dressing",
+   "kw": [
+    "condiment",
+    "caesar",
+    "dressing",
+    "salad"
+   ],
+   "per100": {
+    "kcal": 541.38,
+    "p": 2.07,
+    "c": 3.45,
+    "f": 57.93
+   },
+   "portion": {
+    "grams": 29,
+    "unit": "2 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 157,
+    "p": 0.6,
+    "c": 1,
+    "f": 16.8,
+    "fiber": 0.1,
+    "sugar": 0.8,
+    "satfat": 2.5,
+    "sodium": 351,
+    "potassium": 8,
+    "chol": 11,
+    "calcium": 14,
+    "iron": 0.3
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Blue Cheese Dressing",
+   "kw": [
+    "condiment",
+    "blue",
+    "cheese",
+    "dressing",
+    "salad",
+    "dip"
+   ],
+   "per100": {
+    "kcal": 483.87,
+    "p": 1.29,
+    "c": 4.84,
+    "f": 50.97
+   },
+   "portion": {
+    "grams": 31,
+    "unit": "2 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 150,
+    "p": 0.4,
+    "c": 1.5,
+    "f": 15.8,
+    "fiber": 0.1,
+    "sugar": 1.1,
+    "satfat": 2.6,
+    "sodium": 199,
+    "potassium": 27,
+    "chol": 10,
+    "calcium": 11,
+    "iron": 0
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Thousand Island Dressing",
+   "kw": [
+    "condiment",
+    "thousand",
+    "island",
+    "dressing",
+    "salad"
+   ],
+   "per100": {
+    "kcal": 377.42,
+    "p": 0.97,
+    "c": 14.52,
+    "f": 35.16
+   },
+   "portion": {
+    "grams": 31,
+    "unit": "2 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 117,
+    "p": 0.3,
+    "c": 4.5,
+    "f": 10.9,
+    "fiber": 0.2,
+    "sugar": 4.7,
+    "satfat": 1.6,
+    "sodium": 298,
+    "potassium": 33,
+    "chol": 8,
+    "calcium": 5,
+    "iron": 0.4
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "French Dressing",
+   "kw": [
+    "condiment",
+    "french",
+    "dressing",
+    "catalina",
+    "salad"
+   ],
+   "per100": {
+    "kcal": 419.35,
+    "p": 0.97,
+    "c": 18.71,
+    "f": 39.03
+   },
+   "portion": {
+    "grams": 31,
+    "unit": "2 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 130,
+    "p": 0.3,
+    "c": 5.8,
+    "f": 12.1,
+    "fiber": 0.7,
+    "sugar": 5.4,
+    "satfat": 1.9,
+    "sodium": 205,
+    "potassium": 33,
+    "chol": 0,
+    "calcium": 8,
+    "iron": 0.1
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Balsamic Vinaigrette",
+   "kw": [
+    "condiment",
+    "balsamic",
+    "vinaigrette",
+    "dressing",
+    "salad"
+   ],
+   "per100": {
+    "kcal": 200.0,
+    "p": 0.0,
+    "c": 16.67,
+    "f": 16.67
+   },
+   "portion": {
+    "grams": 30,
+    "unit": "2 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 60,
+    "p": 0,
+    "c": 5,
+    "f": 5,
+    "fiber": 0,
+    "sugar": 4,
+    "satfat": 1,
+    "sodium": 280,
+    "potassium": null,
+    "chol": 0,
+    "calcium": 0,
+    "iron": 0
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Honey Mustard Dressing",
+   "kw": [
+    "condiment",
+    "honey",
+    "mustard",
+    "dressing",
+    "dip"
+   ],
+   "per100": {
+    "kcal": 464.52,
+    "p": 0.97,
+    "c": 23.23,
+    "f": 40.65
+   },
+   "portion": {
+    "grams": 31,
+    "unit": "2 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 144,
+    "p": 0.3,
+    "c": 7.2,
+    "f": 12.6,
+    "fiber": 0.1,
+    "sugar": 4.9,
+    "satfat": 1.6,
+    "sodium": 159,
+    "potassium": 6,
+    "chol": 9,
+    "calcium": 4,
+    "iron": 0.1
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Salsa",
+   "kw": [
+    "condiment",
+    "salsa",
+    "dip",
+    "tomato"
+   ],
+   "per100": {
+    "kcal": 33.33,
+    "p": 1.33,
+    "c": 6.67,
+    "f": 0.33
+   },
+   "portion": {
+    "grams": 30,
+    "unit": "2 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 10,
+    "p": 0.4,
+    "c": 2,
+    "f": 0.1,
+    "fiber": 0.5,
+    "sugar": 1.1,
+    "satfat": 0,
+    "sodium": 197,
+    "potassium": 77,
+    "chol": 0,
+    "calcium": 8,
+    "iron": 0.1
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Hot Sauce",
+   "kw": [
+    "condiment",
+    "hot",
+    "sauce",
+    "franks",
+    "cayenne",
+    "pepper"
+   ],
+   "per100": {
+    "kcal": 0.0,
+    "p": 0.0,
+    "c": 0.0,
+    "f": 0.0
+   },
+   "portion": {
+    "grams": 15,
+    "unit": "1 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 0,
+    "p": 0,
+    "c": 0,
+    "f": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "satfat": 0,
+    "sodium": 570,
+    "potassium": 0,
+    "chol": 0,
+    "calcium": 0,
+    "iron": 0
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Sriracha",
+   "kw": [
+    "condiment",
+    "sriracha",
+    "hot",
+    "chili",
+    "sauce"
+   ],
+   "per100": {
+    "kcal": 0.0,
+    "p": 0.0,
+    "c": 20.0,
+    "f": 0.0
+   },
+   "portion": {
+    "grams": 15,
+    "unit": "1 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 0,
+    "p": 0,
+    "c": 3,
+    "f": 0,
+    "fiber": 0,
+    "sugar": 0,
+    "satfat": 0,
+    "sodium": 225,
+    "potassium": 51,
+    "chol": 0,
+    "calcium": 3,
+    "iron": 0
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Soy Sauce",
+   "kw": [
+    "condiment",
+    "soy",
+    "sauce",
+    "shoyu"
+   ],
+   "per100": {
+    "kcal": 50.0,
+    "p": 8.12,
+    "c": 5.0,
+    "f": 0.62
+   },
+   "portion": {
+    "grams": 16,
+    "unit": "1 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 8,
+    "p": 1.3,
+    "c": 0.8,
+    "f": 0.1,
+    "fiber": 0.1,
+    "sugar": 0.1,
+    "satfat": 0,
+    "sodium": 878,
+    "potassium": 70,
+    "chol": 0,
+    "calcium": 5,
+    "iron": 0.2
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Teriyaki Sauce",
+   "kw": [
+    "condiment",
+    "teriyaki",
+    "sauce",
+    "marinade"
+   ],
+   "per100": {
+    "kcal": 88.89,
+    "p": 6.11,
+    "c": 15.56,
+    "f": 0.0
+   },
+   "portion": {
+    "grams": 18,
+    "unit": "1 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 16,
+    "p": 1.1,
+    "c": 2.8,
+    "f": 0,
+    "fiber": 0,
+    "sugar": 2.5,
+    "satfat": null,
+    "sodium": 690,
+    "potassium": 41,
+    "chol": 0,
+    "calcium": 5,
+    "iron": 0.3
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Steak Sauce",
+   "kw": [
+    "condiment",
+    "steak",
+    "sauce",
+    "a1"
+   ],
+   "per100": {
+    "kcal": 94.12,
+    "p": 1.18,
+    "c": 21.76,
+    "f": 0.0
+   },
+   "portion": {
+    "grams": 17,
+    "unit": "1 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 16,
+    "p": 0.2,
+    "c": 3.7,
+    "f": 0,
+    "fiber": 0.3,
+    "sugar": 1.7,
+    "satfat": 0,
+    "sodium": 280,
+    "potassium": 53,
+    "chol": 0,
+    "calcium": 3,
+    "iron": 0.2
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Tartar Sauce",
+   "kw": [
+    "condiment",
+    "tartar",
+    "sauce",
+    "fish"
+   ],
+   "per100": {
+    "kcal": 210.71,
+    "p": 1.07,
+    "c": 13.21,
+    "f": 16.79
+   },
+   "portion": {
+    "grams": 28,
+    "unit": "2 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 59,
+    "p": 0.3,
+    "c": 3.7,
+    "f": 4.7,
+    "fiber": 0.1,
+    "sugar": 1.2,
+    "satfat": 0.9,
+    "sodium": 187,
+    "potassium": 19,
+    "chol": 2,
+    "calcium": 7,
+    "iron": 0.1
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Cocktail Sauce",
+   "kw": [
+    "condiment",
+    "cocktail",
+    "sauce",
+    "shrimp",
+    "seafood"
+   ],
+   "per100": {
+    "kcal": 128.33,
+    "p": 1.33,
+    "c": 28.17,
+    "f": 1.0
+   },
+   "portion": {
+    "grams": 60,
+    "unit": "1/4 cup"
+   },
+   "perPortion": {
+    "kcal": 77,
+    "p": 0.8,
+    "c": 16.9,
+    "f": 0.6,
+    "fiber": 1.1,
+    "sugar": 7.1,
+    "satfat": 0,
+    "sodium": 757,
+    "potassium": 185,
+    "chol": 0,
+    "calcium": 16,
+    "iron": 0.5
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Sour Cream",
+   "kw": [
+    "condiment",
+    "sour",
+    "cream",
+    "topping",
+    "dip"
+   ],
+   "per100": {
+    "kcal": 196.67,
+    "p": 3.0,
+    "c": 5.67,
+    "f": 18.0
+   },
+   "portion": {
+    "grams": 30,
+    "unit": "2 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 59,
+    "p": 0.9,
+    "c": 1.7,
+    "f": 5.4,
+    "fiber": 0,
+    "sugar": 1,
+    "satfat": 3.2,
+    "sodium": 15,
+    "potassium": 46,
+    "chol": 16,
+    "calcium": 32,
+    "iron": 0
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Relish, Sweet Pickle",
+   "kw": [
+    "condiment",
+    "relish",
+    "sweet",
+    "pickle"
+   ],
+   "per100": {
+    "kcal": 133.33,
+    "p": 0.67,
+    "c": 35.33,
+    "f": 0.67
+   },
+   "portion": {
+    "grams": 15,
+    "unit": "1 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 20,
+    "p": 0.1,
+    "c": 5.3,
+    "f": 0.1,
+    "fiber": 0.2,
+    "sugar": 4.4,
+    "satfat": 0,
+    "sodium": 122,
+    "potassium": 4,
+    "chol": 0,
+    "calcium": 0,
+    "iron": 0.1
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Gravy, Beef",
+   "kw": [
+    "condiment",
+    "gravy",
+    "beef",
+    "sauce"
+   ],
+   "per100": {
+    "kcal": 53.33,
+    "p": 3.83,
+    "c": 4.83,
+    "f": 2.33
+   },
+   "portion": {
+    "grams": 60,
+    "unit": "1/4 cup"
+   },
+   "perPortion": {
+    "kcal": 32,
+    "p": 2.3,
+    "c": 2.9,
+    "f": 1.4,
+    "fiber": 0.2,
+    "sugar": 0.1,
+    "satfat": 0.7,
+    "sodium": 380,
+    "potassium": 49,
+    "chol": 2,
+    "calcium": 4,
+    "iron": 0.4
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Honey",
+   "kw": [
+    "condiment",
+    "honey",
+    "sweetener"
+   ],
+   "per100": {
+    "kcal": 304.76,
+    "p": 0.48,
+    "c": 82.38,
+    "f": 0.0
+   },
+   "portion": {
+    "grams": 21,
+    "unit": "1 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 64,
+    "p": 0.1,
+    "c": 17.3,
+    "f": 0,
+    "fiber": 0,
+    "sugar": 17.2,
+    "satfat": 0,
+    "sodium": 1,
+    "potassium": 11,
+    "chol": 0,
+    "calcium": 1,
+    "iron": 0.1
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Maple Syrup",
+   "kw": [
+    "condiment",
+    "maple",
+    "syrup",
+    "sweetener",
+    "pancakes"
+   ],
+   "per100": {
+    "kcal": 260.0,
+    "p": 0.0,
+    "c": 67.0,
+    "f": 0.0
+   },
+   "portion": {
+    "grams": 20,
+    "unit": "1 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 52,
+    "p": 0,
+    "c": 13.4,
+    "f": 0,
+    "fiber": 0,
+    "sugar": 12.1,
+    "satfat": 0,
+    "sodium": 2,
+    "potassium": 42,
+    "chol": 0,
+    "calcium": 20,
+    "iron": 0
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Jelly, Grape",
+   "kw": [
+    "condiment",
+    "jelly",
+    "grape",
+    "jam",
+    "spread"
+   ],
+   "per100": {
+    "kcal": 250.0,
+    "p": 0.0,
+    "c": 65.0,
+    "f": 0.0
+   },
+   "portion": {
+    "grams": 20,
+    "unit": "1 Tbsp"
+   },
+   "perPortion": {
+    "kcal": 50,
+    "p": 0,
+    "c": 13,
+    "f": 0,
+    "fiber": null,
+    "sugar": 9,
+    "satfat": null,
+    "sodium": 5,
+    "potassium": null,
+    "chol": null,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Condiments"
+  },
+  {
+   "name": "Corn Flakes",
+   "kw": [
+    "breakfast",
+    "cereal",
+    "corn",
+    "flakes",
+    "kelloggs"
+   ],
+   "per100": {
+    "kcal": 357.14,
+    "p": 7.14,
+    "c": 85.71,
+    "f": 0.0
+   },
+   "portion": {
+    "grams": 28,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 100,
+    "p": 2,
+    "c": 24,
+    "f": 0,
+    "fiber": 1,
+    "sugar": 2,
+    "satfat": 0,
+    "sodium": 160,
+    "potassium": 25,
+    "chol": 0,
+    "calcium": 0,
+    "iron": 9
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "Frosted Flakes",
+   "kw": [
+    "breakfast",
+    "cereal",
+    "frosted",
+    "flakes",
+    "kelloggs"
+   ],
+   "per100": {
+    "kcal": 351.35,
+    "p": 5.41,
+    "c": 89.19,
+    "f": 0.0
+   },
+   "portion": {
+    "grams": 37,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 130,
+    "p": 2,
+    "c": 33,
+    "f": 0,
+    "fiber": 1,
+    "sugar": 12,
+    "satfat": 0,
+    "sodium": 190,
+    "potassium": 30,
+    "chol": 0,
+    "calcium": 0,
+    "iron": 7.2
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "Crisp Rice Cereal",
+   "kw": [
+    "breakfast",
+    "cereal",
+    "rice",
+    "krispies",
+    "crisp",
+    "rice"
+   ],
+   "per100": {
+    "kcal": 379.31,
+    "p": 6.9,
+    "c": 85.17,
+    "f": 2.07
+   },
+   "portion": {
+    "grams": 29,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 110,
+    "p": 2,
+    "c": 24.7,
+    "f": 0.6,
+    "fiber": 0.1,
+    "sugar": 2.9,
+    "satfat": 0.1,
+    "sodium": 153,
+    "potassium": 36,
+    "chol": 0,
+    "calcium": 1.5,
+    "iron": 8.8
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "Honey Nut Cheerios",
+   "kw": [
+    "breakfast",
+    "cereal",
+    "honey",
+    "nut",
+    "cheerios",
+    "general",
+    "mills"
+   ],
+   "per100": {
+    "kcal": 378.38,
+    "p": 8.11,
+    "c": 81.08,
+    "f": 5.41
+   },
+   "portion": {
+    "grams": 37,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 140,
+    "p": 3,
+    "c": 30,
+    "f": 2,
+    "fiber": 3,
+    "sugar": 12,
+    "satfat": 0,
+    "sodium": 210,
+    "potassium": 150,
+    "chol": 0,
+    "calcium": 130,
+    "iron": 3.6
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "Fruit Rings Cereal",
+   "kw": [
+    "breakfast",
+    "cereal",
+    "froot",
+    "loops",
+    "fruit",
+    "rings",
+    "kelloggs"
+   ],
+   "per100": {
+    "kcal": 365.52,
+    "p": 5.52,
+    "c": 86.21,
+    "f": 3.79
+   },
+   "portion": {
+    "grams": 29,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 106,
+    "p": 1.6,
+    "c": 25,
+    "f": 1.1,
+    "fiber": 3.2,
+    "sugar": 10,
+    "satfat": 0.5,
+    "sodium": 150,
+    "potassium": 44,
+    "chol": 0,
+    "calcium": 3,
+    "iron": 4.5
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "Marshmallow Cereal",
+   "kw": [
+    "breakfast",
+    "cereal",
+    "lucky",
+    "charms",
+    "marshmallow"
+   ],
+   "per100": {
+    "kcal": 388.89,
+    "p": 8.33,
+    "c": 83.33,
+    "f": 4.17
+   },
+   "portion": {
+    "grams": 36,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 140,
+    "p": 3,
+    "c": 30,
+    "f": 1.5,
+    "fiber": 2,
+    "sugar": 12,
+    "satfat": 0,
+    "sodium": 230,
+    "potassium": null,
+    "chol": 0,
+    "calcium": 130,
+    "iron": 3.6
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "Cinnamon Toast Cereal",
+   "kw": [
+    "breakfast",
+    "cereal",
+    "cinnamon",
+    "toast",
+    "crunch"
+   ],
+   "per100": {
+    "kcal": 414.63,
+    "p": 4.88,
+    "c": 80.49,
+    "f": 9.76
+   },
+   "portion": {
+    "grams": 41,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 170,
+    "p": 2,
+    "c": 33,
+    "f": 4,
+    "fiber": 2,
+    "sugar": 12,
+    "satfat": 0,
+    "sodium": 230,
+    "potassium": null,
+    "chol": 0,
+    "calcium": 130,
+    "iron": 3.6
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "Raisin Bran",
+   "kw": [
+    "breakfast",
+    "cereal",
+    "raisin",
+    "bran",
+    "kelloggs"
+   ],
+   "per100": {
+    "kcal": 322.03,
+    "p": 8.47,
+    "c": 79.66,
+    "f": 1.69
+   },
+   "portion": {
+    "grams": 59,
+    "unit": "1 cup"
+   },
+   "perPortion": {
+    "kcal": 190,
+    "p": 5,
+    "c": 47,
+    "f": 1,
+    "fiber": 7,
+    "sugar": 18,
+    "satfat": 0,
+    "sodium": 210,
+    "potassium": 280,
+    "chol": 0,
+    "calcium": 20,
+    "iron": 16.5
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "Instant Oatmeal, Maple & Brown Sugar",
+   "kw": [
+    "breakfast",
+    "instant",
+    "oatmeal",
+    "maple",
+    "brown",
+    "sugar",
+    "quaker",
+    "packet"
+   ],
+   "per100": {
+    "kcal": 372.09,
+    "p": 9.3,
+    "c": 76.74,
+    "f": 4.65
+   },
+   "portion": {
+    "grams": 43,
+    "unit": "1 packet"
+   },
+   "perPortion": {
+    "kcal": 160,
+    "p": 4,
+    "c": 33,
+    "f": 2,
+    "fiber": 3,
+    "sugar": 12,
+    "satfat": 0.5,
+    "sodium": 220,
+    "potassium": 150,
+    "chol": 0,
+    "calcium": 20,
+    "iron": 1.1
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "Instant Oatmeal, Plain",
+   "kw": [
+    "breakfast",
+    "instant",
+    "oatmeal",
+    "plain",
+    "original",
+    "quaker",
+    "packet"
+   ],
+   "per100": {
+    "kcal": 357.14,
+    "p": 14.29,
+    "c": 64.29,
+    "f": 7.14
+   },
+   "portion": {
+    "grams": 28,
+    "unit": "1 packet"
+   },
+   "perPortion": {
+    "kcal": 100,
+    "p": 4,
+    "c": 18,
+    "f": 2,
+    "fiber": 3,
+    "sugar": 0,
+    "satfat": 0.5,
+    "sodium": 75,
+    "potassium": 100,
+    "chol": 0,
+    "calcium": 120,
+    "iron": 7.8
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "Instant Grits, Original",
+   "kw": [
+    "breakfast",
+    "instant",
+    "grits",
+    "original",
+    "quaker",
+    "packet"
+   ],
+   "per100": {
+    "kcal": 357.14,
+    "p": 7.14,
+    "c": 78.57,
+    "f": 0.0
+   },
+   "portion": {
+    "grams": 28,
+    "unit": "1 packet"
+   },
+   "perPortion": {
+    "kcal": 100,
+    "p": 2,
+    "c": 22,
+    "f": 0,
+    "fiber": 1,
+    "sugar": 0,
+    "satfat": 0,
+    "sodium": 310,
+    "potassium": 40,
+    "chol": 0,
+    "calcium": 130,
+    "iron": 12.9
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "Breakfast Sandwich, Frozen",
+   "kw": [
+    "breakfast",
+    "sandwich",
+    "frozen",
+    "egg",
+    "cheese",
+    "english",
+    "muffin"
+   ],
+   "per100": {
+    "kcal": 247.79,
+    "p": 11.5,
+    "c": 26.64,
+    "f": 10.62
+   },
+   "portion": {
+    "grams": 113,
+    "unit": "1 sandwich"
+   },
+   "perPortion": {
+    "kcal": 280,
+    "p": 13,
+    "c": 30.1,
+    "f": 12,
+    "fiber": 2,
+    "sugar": 2,
+    "satfat": 4,
+    "sodium": null,
+    "potassium": 224,
+    "chol": null,
+    "calcium": null,
+    "iron": 2
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "Breakfast Burrito, Frozen",
+   "kw": [
+    "breakfast",
+    "burrito",
+    "frozen",
+    "egg",
+    "sausage",
+    "cheese"
+   ],
+   "per100": {
+    "kcal": 227.34,
+    "p": 8.59,
+    "c": 23.44,
+    "f": 10.16
+   },
+   "portion": {
+    "grams": 128,
+    "unit": "1 burrito"
+   },
+   "perPortion": {
+    "kcal": 291,
+    "p": 11,
+    "c": 30,
+    "f": 13,
+    "fiber": 1,
+    "sugar": 1,
+    "satfat": 4.5,
+    "sodium": 460,
+    "potassium": null,
+    "chol": 105,
+    "calcium": 79,
+    "iron": 1.8
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "Turkey Breakfast Sausage",
+   "kw": [
+    "breakfast",
+    "turkey",
+    "sausage",
+    "links",
+    "jimmy",
+    "dean"
+   ],
+   "per100": {
+    "kcal": 235.14,
+    "p": 19.73,
+    "c": 3.51,
+    "f": 14.32
+   },
+   "portion": {
+    "grams": 37,
+    "unit": "2 links"
+   },
+   "perPortion": {
+    "kcal": 87,
+    "p": 7.3,
+    "c": 1.3,
+    "f": 5.3,
+    "fiber": 0,
+    "sugar": 0.7,
+    "satfat": 2,
+    "sodium": 253,
+    "potassium": null,
+    "chol": 7,
+    "calcium": 13,
+    "iron": 1
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "Hash Brown Patty, Frozen",
+   "kw": [
+    "breakfast",
+    "hash",
+    "brown",
+    "patty",
+    "frozen",
+    "ore",
+    "ida"
+   ],
+   "per100": {
+    "kcal": 187.5,
+    "p": 3.12,
+    "c": 20.31,
+    "f": 10.94
+   },
+   "portion": {
+    "grams": 64,
+    "unit": "1 patty"
+   },
+   "perPortion": {
+    "kcal": 120,
+    "p": 2,
+    "c": 13,
+    "f": 7,
+    "fiber": 1,
+    "sugar": 0,
+    "satfat": 1,
+    "sodium": 310,
+    "potassium": 300,
+    "chol": 0,
+    "calcium": 0,
+    "iron": 0.4
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "Toaster Pastry, Frosted Strawberry",
+   "kw": [
+    "breakfast",
+    "toaster",
+    "pastry",
+    "pop",
+    "tarts",
+    "frosted",
+    "strawberry"
+   ],
+   "per100": {
+    "kcal": 385.42,
+    "p": 4.17,
+    "c": 73.96,
+    "f": 8.33
+   },
+   "portion": {
+    "grams": 48,
+    "unit": "1 pastry"
+   },
+   "perPortion": {
+    "kcal": 185,
+    "p": 2,
+    "c": 35.5,
+    "f": 4,
+    "fiber": 0.5,
+    "sugar": 15.5,
+    "satfat": 1.3,
+    "sodium": 155,
+    "potassium": 25,
+    "chol": 0,
+    "calcium": 5,
+    "iron": 0.9
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "Granola Bar, Oats & Honey",
+   "kw": [
+    "breakfast",
+    "granola",
+    "bar",
+    "oats",
+    "honey",
+    "nature",
+    "valley",
+    "snack"
+   ],
+   "per100": {
+    "kcal": 476.19,
+    "p": 9.52,
+    "c": 71.43,
+    "f": 16.67
+   },
+   "portion": {
+    "grams": 21,
+    "unit": "1 bar"
+   },
+   "perPortion": {
+    "kcal": 100,
+    "p": 2,
+    "c": 15,
+    "f": 3.5,
+    "fiber": 1,
+    "sugar": 6,
+    "satfat": 0,
+    "sodium": 70,
+    "potassium": null,
+    "chol": 0,
+    "calcium": 0,
+    "iron": 0.5
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "Cinnamon Roll, Refrigerated",
+   "kw": [
+    "breakfast",
+    "cinnamon",
+    "roll",
+    "pillsbury",
+    "icing"
+   ],
+   "per100": {
+    "kcal": 340.91,
+    "p": 4.55,
+    "c": 54.55,
+    "f": 11.36
+   },
+   "portion": {
+    "grams": 44,
+    "unit": "1 roll with icing"
+   },
+   "perPortion": {
+    "kcal": 150,
+    "p": 2,
+    "c": 24,
+    "f": 5,
+    "fiber": 0,
+    "sugar": 10,
+    "satfat": 3,
+    "sodium": 340,
+    "potassium": null,
+    "chol": 0,
+    "calcium": 0,
+    "iron": 0.8
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "French Toast Sticks, Frozen",
+   "kw": [
+    "breakfast",
+    "french",
+    "toast",
+    "sticks",
+    "frozen"
+   ],
+   "per100": {
+    "kcal": 281.82,
+    "p": 4.55,
+    "c": 36.36,
+    "f": 13.64
+   },
+   "portion": {
+    "grams": 88,
+    "unit": "4 sticks"
+   },
+   "perPortion": {
+    "kcal": 248,
+    "p": 4,
+    "c": 32,
+    "f": 12,
+    "fiber": 1.6,
+    "sugar": 8.8,
+    "satfat": 1.6,
+    "sodium": 272,
+    "potassium": 40,
+    "chol": 16,
+    "calcium": 56,
+    "iron": 1.4
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "Pancake & Sausage on a Stick, Frozen",
+   "kw": [
+    "breakfast",
+    "pancake",
+    "sausage",
+    "stick",
+    "jimmy",
+    "dean"
+   ],
+   "per100": {
+    "kcal": 271.43,
+    "p": 8.57,
+    "c": 34.29,
+    "f": 12.86
+   },
+   "portion": {
+    "grams": 70,
+    "unit": "1 piece"
+   },
+   "perPortion": {
+    "kcal": 190,
+    "p": 6,
+    "c": 24,
+    "f": 9,
+    "fiber": 1,
+    "sugar": 9,
+    "satfat": 2.5,
+    "sodium": 470,
+    "potassium": 70,
+    "chol": 20,
+    "calcium": 20,
+    "iron": 1
+   },
+   "brand": "Breakfast"
+  },
+  {
+   "name": "Jumbo Jack",
+   "kw": [
+    "jack",
+    "in",
+    "the",
+    "box",
+    "jumbo",
+    "jack"
+   ],
+   "per100": {
+    "kcal": 240.74,
+    "p": 10.65,
+    "c": 14.81,
+    "f": 15.28
+   },
+   "portion": {
+    "grams": 216,
+    "unit": "1 sandwich"
+   },
+   "perPortion": {
+    "kcal": 520,
+    "p": 23,
+    "c": 32,
+    "f": 33,
+    "fiber": 2,
+    "sugar": 6,
+    "satfat": 10,
+    "sodium": 700,
+    "potassium": 370,
+    "chol": 60,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Jack in the Box"
+  },
+  {
+   "name": "Bacon Ultimate Cheeseburger",
+   "kw": [
+    "jack",
+    "in",
+    "the",
+    "box",
+    "bacon",
+    "ultimate",
+    "cheeseburger"
+   ],
+   "per100": {
+    "kcal": 340.66,
+    "p": 20.15,
+    "c": 11.72,
+    "f": 23.81
+   },
+   "portion": {
+    "grams": 273,
+    "unit": "1 sandwich"
+   },
+   "perPortion": {
+    "kcal": 930,
+    "p": 55,
+    "c": 32,
+    "f": 65,
+    "fiber": 1,
+    "sugar": 6,
+    "satfat": 25,
+    "sodium": 1960,
+    "potassium": 570,
+    "chol": 165,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Jack in the Box"
+  },
+  {
+   "name": "Sourdough Jack",
+   "kw": [
+    "jack",
+    "in",
+    "the",
+    "box",
+    "sourdough",
+    "jack"
+   ],
+   "per100": {
+    "kcal": 308.04,
+    "p": 14.73,
+    "c": 17.41,
+    "f": 19.64
+   },
+   "portion": {
+    "grams": 224,
+    "unit": "1 sandwich"
+   },
+   "perPortion": {
+    "kcal": 690,
+    "p": 33,
+    "c": 39,
+    "f": 44,
+    "fiber": 3,
+    "sugar": 7,
+    "satfat": 15,
+    "sodium": 1300,
+    "potassium": 430,
+    "chol": 90,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Jack in the Box"
+  },
+  {
+   "name": "Chicken Sandwich",
+   "kw": [
+    "jack",
+    "in",
+    "the",
+    "box",
+    "chicken",
+    "sandwich"
+   ],
+   "per100": {
+    "kcal": 309.39,
+    "p": 8.29,
+    "c": 22.1,
+    "f": 20.99
+   },
+   "portion": {
+    "grams": 181,
+    "unit": "1 sandwich"
+   },
+   "perPortion": {
+    "kcal": 560,
+    "p": 15,
+    "c": 40,
+    "f": 38,
+    "fiber": 2,
+    "sugar": 4,
+    "satfat": 6,
+    "sodium": 940,
+    "potassium": 240,
+    "chol": 40,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Jack in the Box"
+  },
+  {
+   "name": "Jack's Spicy Chicken Sandwich",
+   "kw": [
+    "jack",
+    "in",
+    "the",
+    "box",
+    "jack",
+    "s",
+    "spicy",
+    "chicken",
+    "sandwich"
+   ],
+   "per100": {
+    "kcal": 260.38,
+    "p": 10.19,
+    "c": 19.25,
+    "f": 15.85
+   },
+   "portion": {
+    "grams": 265,
+    "unit": "1 sandwich"
+   },
+   "perPortion": {
+    "kcal": 690,
+    "p": 27,
+    "c": 51,
+    "f": 42,
+    "fiber": 3,
+    "sugar": 4,
+    "satfat": 6,
+    "sodium": 1360,
+    "potassium": 440,
+    "chol": 55,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Jack in the Box"
+  },
+  {
+   "name": "Seasoned Curly Fries (Medium)",
+   "kw": [
+    "jack",
+    "in",
+    "the",
+    "box",
+    "seasoned",
+    "curly",
+    "fries",
+    "medium"
+   ],
+   "per100": {
+    "kcal": 330.77,
+    "p": 3.85,
+    "c": 35.38,
+    "f": 19.23
+   },
+   "portion": {
+    "grams": 130,
+    "unit": "medium"
+   },
+   "perPortion": {
+    "kcal": 430,
+    "p": 5,
+    "c": 46,
+    "f": 25,
+    "fiber": 4,
+    "sugar": 0,
+    "satfat": 2,
+    "sodium": 940,
+    "potassium": 530,
+    "chol": 0,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Jack in the Box"
+  },
+  {
+   "name": "Tacos, Regular (2 Tacos)",
+   "kw": [
+    "jack",
+    "in",
+    "the",
+    "box",
+    "tacos",
+    "regular",
+    "2",
+    "tacos"
+   ],
+   "per100": {
+    "kcal": 209.88,
+    "p": 7.41,
+    "c": 20.37,
+    "f": 11.73
+   },
+   "portion": {
+    "grams": 162,
+    "unit": "2 tacos"
+   },
+   "perPortion": {
+    "kcal": 340,
+    "p": 12,
+    "c": 33,
+    "f": 19,
+    "fiber": 5,
+    "sugar": 2,
+    "satfat": 6,
+    "sodium": 720,
+    "potassium": 360,
+    "chol": 25,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Jack in the Box"
+  },
+  {
+   "name": "Jr. Bacon Cheeseburger",
+   "kw": [
+    "jack",
+    "in",
+    "the",
+    "box",
+    "jr",
+    "bacon",
+    "cheeseburger"
+   ],
+   "per100": {
+    "kcal": 361.54,
+    "p": 13.85,
+    "c": 23.08,
+    "f": 23.85
+   },
+   "portion": {
+    "grams": 130,
+    "unit": "1 sandwich"
+   },
+   "perPortion": {
+    "kcal": 470,
+    "p": 18,
+    "c": 30,
+    "f": 31,
+    "fiber": 1,
+    "sugar": 5,
+    "satfat": 9,
+    "sodium": 1000,
+    "potassium": 190,
+    "chol": 45,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Jack in the Box"
+  },
+  {
+   "name": "Egg Roll (3 pc.)",
+   "kw": [
+    "jack",
+    "in",
+    "the",
+    "box",
+    "egg",
+    "roll",
+    "3",
+    "pc"
+   ],
+   "per100": {
+    "kcal": 220.93,
+    "p": 8.14,
+    "c": 23.26,
+    "f": 11.63
+   },
+   "portion": {
+    "grams": 258,
+    "unit": "3 pieces"
+   },
+   "perPortion": {
+    "kcal": 570,
+    "p": 21,
+    "c": 60,
+    "f": 30,
+    "fiber": 6,
+    "sugar": 9,
+    "satfat": 8,
+    "sodium": 1470,
+    "potassium": 850,
+    "chol": 30,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Jack in the Box"
+  },
+  {
+   "name": "Hook & Ladder",
+   "kw": [
+    "firehouse",
+    "subs",
+    "hook",
+    "ladder",
+    "sub",
+    "sandwich"
+   ],
+   "per100": {
+    "kcal": 710.0,
+    "p": 37.0,
+    "c": 63.0,
+    "f": 35.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 medium sub"
+   },
+   "perPortion": {
+    "kcal": 710,
+    "p": 37,
+    "c": 63,
+    "f": 35,
+    "fiber": 2,
+    "sugar": 14,
+    "satfat": 9,
+    "sodium": 1540,
+    "potassium": null,
+    "chol": 80,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Firehouse Subs"
+  },
+  {
+   "name": "Firehouse Meatball",
+   "kw": [
+    "firehouse",
+    "subs",
+    "firehouse",
+    "meatball",
+    "sub",
+    "sandwich"
+   ],
+   "per100": {
+    "kcal": 820.0,
+    "p": 37.0,
+    "c": 59.0,
+    "f": 49.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 medium sub"
+   },
+   "perPortion": {
+    "kcal": 820,
+    "p": 37,
+    "c": 59,
+    "f": 49,
+    "fiber": 2,
+    "sugar": 9,
+    "satfat": 20,
+    "sodium": 1890,
+    "potassium": null,
+    "chol": 75,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Firehouse Subs"
+  },
+  {
+   "name": "New York Steamer",
+   "kw": [
+    "firehouse",
+    "subs",
+    "new",
+    "york",
+    "steamer",
+    "sub",
+    "sandwich"
+   ],
+   "per100": {
+    "kcal": 720.0,
+    "p": 41.0,
+    "c": 49.0,
+    "f": 39.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 medium sub"
+   },
+   "perPortion": {
+    "kcal": 720,
+    "p": 41,
+    "c": 49,
+    "f": 39,
+    "fiber": 0,
+    "sugar": 6,
+    "satfat": 10,
+    "sodium": 2130,
+    "potassium": null,
+    "chol": 75,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Firehouse Subs"
+  },
+  {
+   "name": "The Italian",
+   "kw": [
+    "firehouse",
+    "subs",
+    "the",
+    "italian",
+    "sub",
+    "sandwich"
+   ],
+   "per100": {
+    "kcal": 920.0,
+    "p": 40.0,
+    "c": 65.0,
+    "f": 56.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 medium sub"
+   },
+   "perPortion": {
+    "kcal": 920,
+    "p": 40,
+    "c": 65,
+    "f": 56,
+    "fiber": 2,
+    "sugar": 16,
+    "satfat": 16,
+    "sodium": 2300,
+    "potassium": null,
+    "chol": 85,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Firehouse Subs"
+  },
+  {
+   "name": "Turkey Bacon Ranch",
+   "kw": [
+    "firehouse",
+    "subs",
+    "turkey",
+    "bacon",
+    "ranch",
+    "sub",
+    "sandwich"
+   ],
+   "per100": {
+    "kcal": 900.0,
+    "p": 41.0,
+    "c": 56.0,
+    "f": 58.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 medium sub"
+   },
+   "perPortion": {
+    "kcal": 900,
+    "p": 41,
+    "c": 56,
+    "f": 58,
+    "fiber": 3,
+    "sugar": 11,
+    "satfat": 14,
+    "sodium": 1860,
+    "potassium": null,
+    "chol": 105,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Firehouse Subs"
+  },
+  {
+   "name": "Club on a Sub",
+   "kw": [
+    "firehouse",
+    "subs",
+    "club",
+    "on",
+    "a",
+    "sub",
+    "sub",
+    "sandwich"
+   ],
+   "per100": {
+    "kcal": 760.0,
+    "p": 40.0,
+    "c": 63.0,
+    "f": 39.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 medium sub"
+   },
+   "perPortion": {
+    "kcal": 760,
+    "p": 40,
+    "c": 63,
+    "f": 39,
+    "fiber": 2,
+    "sugar": 15,
+    "satfat": 11,
+    "sodium": 1680,
+    "potassium": null,
+    "chol": 95,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Firehouse Subs"
+  },
+  {
+   "name": "Engineer",
+   "kw": [
+    "firehouse",
+    "subs",
+    "engineer",
+    "sub",
+    "sandwich"
+   ],
+   "per100": {
+    "kcal": 690.0,
+    "p": 39.0,
+    "c": 60.0,
+    "f": 35.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 medium sub"
+   },
+   "perPortion": {
+    "kcal": 690,
+    "p": 39,
+    "c": 60,
+    "f": 35,
+    "fiber": 4,
+    "sugar": 8,
+    "satfat": 9,
+    "sodium": 1730,
+    "potassium": null,
+    "chol": 70,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Firehouse Subs"
+  },
+  {
+   "name": "Smokehouse Beef & Cheddar Brisket",
+   "kw": [
+    "firehouse",
+    "subs",
+    "smokehouse",
+    "beef",
+    "cheddar",
+    "brisket",
+    "sub",
+    "sandwich"
+   ],
+   "per100": {
+    "kcal": 890.0,
+    "p": 32.0,
+    "c": 59.0,
+    "f": 59.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 medium sub"
+   },
+   "perPortion": {
+    "kcal": 890,
+    "p": 32,
+    "c": 59,
+    "f": 59,
+    "fiber": 0,
+    "sugar": 16,
+    "satfat": 19,
+    "sodium": 1680,
+    "potassium": null,
+    "chol": 110,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Firehouse Subs"
+  },
+  {
+   "name": "Veggie",
+   "kw": [
+    "firehouse",
+    "subs",
+    "veggie",
+    "sub",
+    "sandwich"
+   ],
+   "per100": {
+    "kcal": 710.0,
+    "p": 25.0,
+    "c": 58.0,
+    "f": 43.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 medium sub"
+   },
+   "perPortion": {
+    "kcal": 710,
+    "p": 25,
+    "c": 58,
+    "f": 43,
+    "fiber": 3,
+    "sugar": 8,
+    "satfat": 13,
+    "sodium": 1470,
+    "potassium": null,
+    "chol": 40,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Firehouse Subs"
+  },
+  {
+   "name": "USDA Choice Sirloin",
+   "kw": [
+    "texas",
+    "roadhouse",
+    "usda",
+    "choice",
+    "sirloin",
+    "steakhouse",
+    "steak"
+   ],
+   "per100": {
+    "kcal": 147.06,
+    "p": 27.06,
+    "c": 1.76,
+    "f": 3.53
+   },
+   "portion": {
+    "grams": 170,
+    "unit": "6 oz steak"
+   },
+   "perPortion": {
+    "kcal": 250,
+    "p": 46,
+    "c": 3,
+    "f": 6,
+    "fiber": 1,
+    "sugar": 1,
+    "satfat": 2.5,
+    "sodium": 560,
+    "potassium": null,
+    "chol": 125,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Texas Roadhouse"
+  },
+  {
+   "name": "Ft. Worth Ribeye",
+   "kw": [
+    "texas",
+    "roadhouse",
+    "ft",
+    "worth",
+    "ribeye",
+    "steakhouse",
+    "steak"
+   ],
+   "per100": {
+    "kcal": 282.35,
+    "p": 22.94,
+    "c": 3.53,
+    "f": 21.18
+   },
+   "portion": {
+    "grams": 340,
+    "unit": "12 oz steak"
+   },
+   "perPortion": {
+    "kcal": 960,
+    "p": 78,
+    "c": 12,
+    "f": 72,
+    "fiber": 4,
+    "sugar": 2,
+    "satfat": 30,
+    "sodium": 1180,
+    "potassium": null,
+    "chol": 240,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Texas Roadhouse"
+  },
+  {
+   "name": "Grilled BBQ Chicken",
+   "kw": [
+    "texas",
+    "roadhouse",
+    "grilled",
+    "bbq",
+    "chicken",
+    "steakhouse",
+    "steak"
+   ],
+   "per100": {
+    "kcal": 300.0,
+    "p": 46.0,
+    "c": 19.0,
+    "f": 3.5
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 serving"
+   },
+   "perPortion": {
+    "kcal": 300,
+    "p": 46,
+    "c": 19,
+    "f": 3.5,
+    "fiber": 2,
+    "sugar": 15,
+    "satfat": 1,
+    "sodium": 450,
+    "potassium": null,
+    "chol": 160,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Texas Roadhouse"
+  },
+  {
+   "name": "Chicken Critters",
+   "kw": [
+    "texas",
+    "roadhouse",
+    "chicken",
+    "critters",
+    "steakhouse",
+    "steak"
+   ],
+   "per100": {
+    "kcal": 480.0,
+    "p": 45.0,
+    "c": 26.0,
+    "f": 21.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 serving (without dipping sauce)"
+   },
+   "perPortion": {
+    "kcal": 480,
+    "p": 45,
+    "c": 26,
+    "f": 21,
+    "fiber": 3,
+    "sugar": 2,
+    "satfat": 4,
+    "sodium": 1190,
+    "potassium": null,
+    "chol": 130,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Texas Roadhouse"
+  },
+  {
+   "name": "Loaded Baked Potato",
+   "kw": [
+    "texas",
+    "roadhouse",
+    "loaded",
+    "baked",
+    "potato",
+    "steakhouse",
+    "steak"
+   ],
+   "per100": {
+    "kcal": 655.0,
+    "p": 17.5,
+    "c": 60.5,
+    "f": 38.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 loaded potato"
+   },
+   "perPortion": {
+    "kcal": 655,
+    "p": 17.5,
+    "c": 60.5,
+    "f": 38,
+    "fiber": 6,
+    "sugar": 3.5,
+    "satfat": 17.5,
+    "sodium": 2390,
+    "potassium": null,
+    "chol": 65,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Texas Roadhouse"
+  },
+  {
+   "name": "House Salad with Ranch",
+   "kw": [
+    "texas",
+    "roadhouse",
+    "house",
+    "salad",
+    "with",
+    "ranch",
+    "steakhouse",
+    "steak"
+   ],
+   "per100": {
+    "kcal": 520.0,
+    "p": 13.5,
+    "c": 13.0,
+    "f": 47.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 side salad with ranch"
+   },
+   "perPortion": {
+    "kcal": 520,
+    "p": 13.5,
+    "c": 13,
+    "f": 47,
+    "fiber": 2,
+    "sugar": 4.5,
+    "satfat": 12.5,
+    "sodium": 640,
+    "potassium": null,
+    "chol": 150,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Texas Roadhouse"
+  },
+  {
+   "name": "Dinner Roll with Cinnamon Butter",
+   "kw": [
+    "texas",
+    "roadhouse",
+    "dinner",
+    "roll",
+    "with",
+    "cinnamon",
+    "butter",
+    "steakhouse",
+    "steak"
+   ],
+   "per100": {
+    "kcal": 290.0,
+    "p": 5.0,
+    "c": 30.0,
+    "f": 17.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 roll with cinnamon butter"
+   },
+   "perPortion": {
+    "kcal": 290,
+    "p": 5,
+    "c": 30,
+    "f": 17,
+    "fiber": 1,
+    "sugar": 6,
+    "satfat": 6,
+    "sodium": 320,
+    "potassium": null,
+    "chol": 0,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Texas Roadhouse"
+  },
+  {
+   "name": "Steak Fries",
+   "kw": [
+    "texas",
+    "roadhouse",
+    "steak",
+    "fries",
+    "steakhouse",
+    "steak"
+   ],
+   "per100": {
+    "kcal": 360.0,
+    "p": 5.0,
+    "c": 53.0,
+    "f": 14.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 side serving"
+   },
+   "perPortion": {
+    "kcal": 360,
+    "p": 5,
+    "c": 53,
+    "f": 14,
+    "fiber": 6,
+    "sugar": 0.5,
+    "satfat": 2.5,
+    "sodium": 1970,
+    "potassium": null,
+    "chol": 0,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Texas Roadhouse"
+  },
+  {
+   "name": "Cactus Blossom",
+   "kw": [
+    "texas",
+    "roadhouse",
+    "cactus",
+    "blossom",
+    "steakhouse",
+    "steak"
+   ],
+   "per100": {
+    "kcal": 2250.0,
+    "p": 25.0,
+    "c": 236.0,
+    "f": 135.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 whole appetizer"
+   },
+   "perPortion": {
+    "kcal": 2250,
+    "p": 25,
+    "c": 236,
+    "f": 135,
+    "fiber": 19,
+    "sugar": 36,
+    "satfat": 26,
+    "sodium": 5000,
+    "potassium": null,
+    "chol": 15,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Texas Roadhouse"
+  },
+  {
+   "name": "ButterBurger (Single)",
+   "kw": [
+    "culver",
+    "s",
+    "butterburger",
+    "single"
+   ],
+   "per100": {
+    "kcal": 390.0,
+    "p": 20.0,
+    "c": 39.0,
+    "f": 19.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 sandwich"
+   },
+   "perPortion": {
+    "kcal": 390,
+    "p": 20,
+    "c": 39,
+    "f": 19,
+    "fiber": 1,
+    "sugar": 6,
+    "satfat": 6.8,
+    "sodium": 570,
+    "potassium": null,
+    "chol": 56,
+    "calcium": 195,
+    "iron": null
+   },
+   "brand": "Culver's"
+  },
+  {
+   "name": "ButterBurger Cheese (Single)",
+   "kw": [
+    "culver",
+    "s",
+    "butterburger",
+    "cheese",
+    "single"
+   ],
+   "per100": {
+    "kcal": 460.0,
+    "p": 23.0,
+    "c": 40.0,
+    "f": 25.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 sandwich"
+   },
+   "perPortion": {
+    "kcal": 460,
+    "p": 23,
+    "c": 40,
+    "f": 25,
+    "fiber": 1,
+    "sugar": 7,
+    "satfat": 10.3,
+    "sodium": 710,
+    "potassium": null,
+    "chol": 72,
+    "calcium": 325,
+    "iron": null
+   },
+   "brand": "Culver's"
+  },
+  {
+   "name": "Mushroom & Swiss ButterBurger (Single)",
+   "kw": [
+    "culver",
+    "s",
+    "mushroom",
+    "swiss",
+    "butterburger",
+    "single"
+   ],
+   "per100": {
+    "kcal": 490.0,
+    "p": 26.0,
+    "c": 40.0,
+    "f": 27.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 sandwich"
+   },
+   "perPortion": {
+    "kcal": 490,
+    "p": 26,
+    "c": 40,
+    "f": 27,
+    "fiber": 1,
+    "sugar": 6,
+    "satfat": 10.3,
+    "sodium": 654,
+    "potassium": null,
+    "chol": 76,
+    "calcium": 455,
+    "iron": null
+   },
+   "brand": "Culver's"
+  },
+  {
+   "name": "Chicken Tenders",
+   "kw": [
+    "culver",
+    "s",
+    "chicken",
+    "tenders"
+   ],
+   "per100": {
+    "kcal": 540.0,
+    "p": 40.0,
+    "c": 42.0,
+    "f": 24.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "4 piece"
+   },
+   "perPortion": {
+    "kcal": 540,
+    "p": 40,
+    "c": 42,
+    "f": 24,
+    "fiber": 2,
+    "sugar": 0,
+    "satfat": 2.8,
+    "sodium": 1840,
+    "potassium": null,
+    "chol": 94,
+    "calcium": 39,
+    "iron": null
+   },
+   "brand": "Culver's"
+  },
+  {
+   "name": "Crinkle Cut Fries",
+   "kw": [
+    "culver",
+    "s",
+    "crinkle",
+    "cut",
+    "fries"
+   ],
+   "per100": {
+    "kcal": 360.0,
+    "p": 6.0,
+    "c": 53.0,
+    "f": 14.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "Regular order"
+   },
+   "perPortion": {
+    "kcal": 360,
+    "p": 6,
+    "c": 53,
+    "f": 14,
+    "fiber": 4,
+    "sugar": 22,
+    "satfat": 2,
+    "sodium": 530,
+    "potassium": null,
+    "chol": 0,
+    "calcium": 0,
+    "iron": null
+   },
+   "brand": "Culver's"
+  },
+  {
+   "name": "Wisconsin Cheese Curds",
+   "kw": [
+    "culver",
+    "s",
+    "wisconsin",
+    "cheese",
+    "curds"
+   ],
+   "per100": {
+    "kcal": 510.0,
+    "p": 20.0,
+    "c": 51.0,
+    "f": 25.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 order"
+   },
+   "perPortion": {
+    "kcal": 510,
+    "p": 20,
+    "c": 51,
+    "f": 25,
+    "fiber": 0,
+    "sugar": 4,
+    "satfat": 12,
+    "sodium": 1230,
+    "potassium": null,
+    "chol": 55,
+    "calcium": 520,
+    "iron": null
+   },
+   "brand": "Culver's"
+  },
+  {
+   "name": "Beef Pot Roast Sandwich",
+   "kw": [
+    "culver",
+    "s",
+    "beef",
+    "pot",
+    "roast",
+    "sandwich"
+   ],
+   "per100": {
+    "kcal": 410.0,
+    "p": 31.0,
+    "c": 41.0,
+    "f": 16.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 sandwich"
+   },
+   "perPortion": {
+    "kcal": 410,
+    "p": 31,
+    "c": 41,
+    "f": 16,
+    "fiber": 1,
+    "sugar": 8,
+    "satfat": 6.5,
+    "sodium": 1060,
+    "potassium": null,
+    "chol": 140,
+    "calcium": 195,
+    "iron": null
+   },
+   "brand": "Culver's"
+  },
+  {
+   "name": "North Atlantic Cod Filet Sandwich",
+   "kw": [
+    "culver",
+    "s",
+    "north",
+    "atlantic",
+    "cod",
+    "filet",
+    "sandwich"
+   ],
+   "per100": {
+    "kcal": 599.0,
+    "p": 27.0,
+    "c": 48.0,
+    "f": 34.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 sandwich"
+   },
+   "perPortion": {
+    "kcal": 599,
+    "p": 27,
+    "c": 48,
+    "f": 34,
+    "fiber": 1,
+    "sugar": 7,
+    "satfat": 7.6,
+    "sodium": 858,
+    "potassium": null,
+    "chol": 103,
+    "calcium": 221,
+    "iron": null
+   },
+   "brand": "Culver's"
+  },
+  {
+   "name": "M&M Vanilla Concrete Mixer (Mini)",
+   "kw": [
+    "culver",
+    "s",
+    "m",
+    "m",
+    "vanilla",
+    "concrete",
+    "mixer",
+    "mini"
+   ],
+   "per100": {
+    "kcal": 510.0,
+    "p": 8.0,
+    "c": 57.0,
+    "f": 27.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "Mini"
+   },
+   "perPortion": {
+    "kcal": 510,
+    "p": 8,
+    "c": 57,
+    "f": 27,
+    "fiber": 1,
+    "sugar": 50,
+    "satfat": 17,
+    "sodium": 121,
+    "potassium": null,
+    "chol": 135,
+    "calcium": 364,
+    "iron": null
+   },
+   "brand": "Culver's"
+  },
+  {
+   "name": "Fettuccine Alfredo",
+   "kw": [
+    "olive",
+    "garden",
+    "fettuccine",
+    "alfredo",
+    "italian",
+    "pasta"
+   ],
+   "per100": {
+    "kcal": 1310.0,
+    "p": 30.0,
+    "c": 95.0,
+    "f": 90.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 dinner entree"
+   },
+   "perPortion": {
+    "kcal": 1310,
+    "p": 30,
+    "c": 95,
+    "f": 90,
+    "fiber": 4,
+    "sugar": 5,
+    "satfat": 55,
+    "sodium": 1210,
+    "potassium": null,
+    "chol": 285,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Olive Garden"
+  },
+  {
+   "name": "Chicken Alfredo",
+   "kw": [
+    "olive",
+    "garden",
+    "chicken",
+    "alfredo",
+    "italian",
+    "pasta"
+   ],
+   "per100": {
+    "kcal": 1570.0,
+    "p": 81.0,
+    "c": 96.0,
+    "f": 95.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 dinner entree"
+   },
+   "perPortion": {
+    "kcal": 1570,
+    "p": 81,
+    "c": 96,
+    "f": 95,
+    "fiber": 5,
+    "sugar": 6,
+    "satfat": 56,
+    "sodium": 2290,
+    "potassium": null,
+    "chol": 430,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Olive Garden"
+  },
+  {
+   "name": "Chicken Parmigiana",
+   "kw": [
+    "olive",
+    "garden",
+    "chicken",
+    "parmigiana",
+    "italian",
+    "pasta"
+   ],
+   "per100": {
+    "kcal": 1020.0,
+    "p": 64.0,
+    "c": 80.0,
+    "f": 51.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 dinner entree"
+   },
+   "perPortion": {
+    "kcal": 1020,
+    "p": 64,
+    "c": 80,
+    "f": 51,
+    "fiber": 7,
+    "sugar": 13,
+    "satfat": 14,
+    "sodium": 3300,
+    "potassium": null,
+    "chol": 155,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Olive Garden"
+  },
+  {
+   "name": "Lasagna Classico",
+   "kw": [
+    "olive",
+    "garden",
+    "lasagna",
+    "classico",
+    "italian",
+    "pasta"
+   ],
+   "per100": {
+    "kcal": 940.0,
+    "p": 54.0,
+    "c": 61.0,
+    "f": 55.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 dinner entree"
+   },
+   "perPortion": {
+    "kcal": 940,
+    "p": 54,
+    "c": 61,
+    "f": 55,
+    "fiber": 6,
+    "sugar": 11,
+    "satfat": 30,
+    "sodium": 2260,
+    "potassium": null,
+    "chol": 200,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Olive Garden"
+  },
+  {
+   "name": "Spaghetti with Meat Sauce",
+   "kw": [
+    "olive",
+    "garden",
+    "spaghetti",
+    "with",
+    "meat",
+    "sauce",
+    "italian",
+    "pasta"
+   ],
+   "per100": {
+    "kcal": 640.0,
+    "p": 26.0,
+    "c": 85.0,
+    "f": 22.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 dinner entree"
+   },
+   "perPortion": {
+    "kcal": 640,
+    "p": 26,
+    "c": 85,
+    "f": 22,
+    "fiber": 4,
+    "sugar": 17,
+    "satfat": 7,
+    "sodium": 1050,
+    "potassium": null,
+    "chol": 60,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Olive Garden"
+  },
+  {
+   "name": "Shrimp Alfredo",
+   "kw": [
+    "olive",
+    "garden",
+    "shrimp",
+    "alfredo",
+    "italian",
+    "pasta"
+   ],
+   "per100": {
+    "kcal": 1470.0,
+    "p": 63.0,
+    "c": 96.0,
+    "f": 93.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 dinner entree"
+   },
+   "perPortion": {
+    "kcal": 1470,
+    "p": 63,
+    "c": 96,
+    "f": 93,
+    "fiber": 4,
+    "sugar": 6,
+    "satfat": 55,
+    "sodium": 1620,
+    "potassium": null,
+    "chol": 525,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Olive Garden"
+  },
+  {
+   "name": "Breadstick with Garlic Topping",
+   "kw": [
+    "olive",
+    "garden",
+    "breadstick",
+    "with",
+    "garlic",
+    "topping",
+    "italian",
+    "pasta"
+   ],
+   "per100": {
+    "kcal": 140.0,
+    "p": 4.0,
+    "c": 25.0,
+    "f": 2.5
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 breadstick"
+   },
+   "perPortion": {
+    "kcal": 140,
+    "p": 4,
+    "c": 25,
+    "f": 2.5,
+    "fiber": 0.5,
+    "sugar": 1,
+    "satfat": 0.5,
+    "sodium": 460,
+    "potassium": null,
+    "chol": 0,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Olive Garden"
+  },
+  {
+   "name": "Zuppa Toscana",
+   "kw": [
+    "olive",
+    "garden",
+    "zuppa",
+    "toscana",
+    "italian",
+    "pasta"
+   ],
+   "per100": {
+    "kcal": 220.0,
+    "p": 7.0,
+    "c": 15.0,
+    "f": 15.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 bowl"
+   },
+   "perPortion": {
+    "kcal": 220,
+    "p": 7,
+    "c": 15,
+    "f": 15,
+    "fiber": 2,
+    "sugar": 2,
+    "satfat": 7,
+    "sodium": 790,
+    "potassium": null,
+    "chol": 40,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Olive Garden"
+  },
+  {
+   "name": "House Salad with Signature Italian Dressing",
+   "kw": [
+    "olive",
+    "garden",
+    "house",
+    "salad",
+    "with",
+    "signature",
+    "italian",
+    "dressing",
+    "italian",
+    "pasta"
+   ],
+   "per100": {
+    "kcal": 150.0,
+    "p": 3.0,
+    "c": 13.0,
+    "f": 10.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 serving"
+   },
+   "perPortion": {
+    "kcal": 150,
+    "p": 3,
+    "c": 13,
+    "f": 10,
+    "fiber": 2,
+    "sugar": 4,
+    "satfat": 1.5,
+    "sodium": 770,
+    "potassium": null,
+    "chol": 0,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Olive Garden"
+  },
+  {
+   "name": "Original Glazed Doughnut",
+   "kw": [
+    "krispy",
+    "kreme",
+    "original",
+    "glazed",
+    "doughnut",
+    "donut",
+    "doughnut"
+   ],
+   "per100": {
+    "kcal": 190.0,
+    "p": 3.0,
+    "c": 22.0,
+    "f": 11.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 doughnut"
+   },
+   "perPortion": {
+    "kcal": 190,
+    "p": 3,
+    "c": 22,
+    "f": 11,
+    "fiber": 0.5,
+    "sugar": 10,
+    "satfat": 5,
+    "sodium": 85,
+    "potassium": null,
+    "chol": 0,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Krispy Kreme"
+  },
+  {
+   "name": "Chocolate Iced Glazed Doughnut",
+   "kw": [
+    "krispy",
+    "kreme",
+    "chocolate",
+    "iced",
+    "glazed",
+    "doughnut",
+    "donut",
+    "doughnut"
+   ],
+   "per100": {
+    "kcal": 240.0,
+    "p": 3.0,
+    "c": 33.0,
+    "f": 11.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 doughnut"
+   },
+   "perPortion": {
+    "kcal": 240,
+    "p": 3,
+    "c": 33,
+    "f": 11,
+    "fiber": 1,
+    "sugar": 20,
+    "satfat": 5,
+    "sodium": 90,
+    "potassium": 35,
+    "chol": 0,
+    "calcium": 40,
+    "iron": 1
+   },
+   "brand": "Krispy Kreme"
+  },
+  {
+   "name": "Glazed Raspberry Filled Doughnut",
+   "kw": [
+    "krispy",
+    "kreme",
+    "glazed",
+    "raspberry",
+    "filled",
+    "doughnut",
+    "donut",
+    "doughnut"
+   ],
+   "per100": {
+    "kcal": 290.0,
+    "p": 4.0,
+    "c": 38.0,
+    "f": 14.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 doughnut"
+   },
+   "perPortion": {
+    "kcal": 290,
+    "p": 4,
+    "c": 38,
+    "f": 14,
+    "fiber": 1,
+    "sugar": 20,
+    "satfat": 7,
+    "sodium": 160,
+    "potassium": null,
+    "chol": 0,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Krispy Kreme"
+  },
+  {
+   "name": "Glazed Kreme Filled Doughnut",
+   "kw": [
+    "krispy",
+    "kreme",
+    "glazed",
+    "kreme",
+    "filled",
+    "doughnut",
+    "donut",
+    "doughnut"
+   ],
+   "per100": {
+    "kcal": 340.0,
+    "p": 4.0,
+    "c": 40.0,
+    "f": 18.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 doughnut"
+   },
+   "perPortion": {
+    "kcal": 340,
+    "p": 4,
+    "c": 40,
+    "f": 18,
+    "fiber": 0.5,
+    "sugar": 22,
+    "satfat": 9,
+    "sodium": 160,
+    "potassium": null,
+    "chol": 0,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Krispy Kreme"
+  },
+  {
+   "name": "Chocolate Iced Kreme Filled Doughnut",
+   "kw": [
+    "krispy",
+    "kreme",
+    "chocolate",
+    "iced",
+    "kreme",
+    "filled",
+    "doughnut",
+    "donut",
+    "doughnut"
+   ],
+   "per100": {
+    "kcal": 350.0,
+    "p": 4.0,
+    "c": 41.0,
+    "f": 19.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 doughnut"
+   },
+   "perPortion": {
+    "kcal": 350,
+    "p": 4,
+    "c": 41,
+    "f": 19,
+    "fiber": 1,
+    "sugar": 23,
+    "satfat": 9,
+    "sodium": 170,
+    "potassium": null,
+    "chol": 0,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Krispy Kreme"
+  },
+  {
+   "name": "Chocolate Iced Custard Filled Doughnut",
+   "kw": [
+    "krispy",
+    "kreme",
+    "chocolate",
+    "iced",
+    "custard",
+    "filled",
+    "doughnut",
+    "donut",
+    "doughnut"
+   ],
+   "per100": {
+    "kcal": 300.0,
+    "p": 4.0,
+    "c": 37.0,
+    "f": 16.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 doughnut"
+   },
+   "perPortion": {
+    "kcal": 300,
+    "p": 4,
+    "c": 37,
+    "f": 16,
+    "fiber": 1,
+    "sugar": 17,
+    "satfat": 8,
+    "sodium": 170,
+    "potassium": null,
+    "chol": 0,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Krispy Kreme"
+  },
+  {
+   "name": "Glazed Lemon Filled Doughnut",
+   "kw": [
+    "krispy",
+    "kreme",
+    "glazed",
+    "lemon",
+    "filled",
+    "doughnut",
+    "donut",
+    "doughnut"
+   ],
+   "per100": {
+    "kcal": 290.0,
+    "p": 4.0,
+    "c": 37.0,
+    "f": 14.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 doughnut"
+   },
+   "perPortion": {
+    "kcal": 290,
+    "p": 4,
+    "c": 37,
+    "f": 14,
+    "fiber": 1,
+    "sugar": 17,
+    "satfat": 7,
+    "sodium": 150,
+    "potassium": null,
+    "chol": 0,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Krispy Kreme"
+  },
+  {
+   "name": "Cinnamon Sugar Cake Doughnut",
+   "kw": [
+    "krispy",
+    "kreme",
+    "cinnamon",
+    "sugar",
+    "cake",
+    "doughnut",
+    "donut",
+    "doughnut"
+   ],
+   "per100": {
+    "kcal": 270.0,
+    "p": 2.0,
+    "c": 29.0,
+    "f": 16.0
+   },
+   "portion": {
+    "grams": 100,
+    "unit": "1 doughnut"
+   },
+   "perPortion": {
+    "kcal": 270,
+    "p": 2,
+    "c": 29,
+    "f": 16,
+    "fiber": 0.5,
+    "sugar": 14,
+    "satfat": 7,
+    "sodium": 260,
+    "potassium": null,
+    "chol": 29,
+    "calcium": null,
+    "iron": null
+   },
+   "brand": "Krispy Kreme"
   }
  ]
 }
